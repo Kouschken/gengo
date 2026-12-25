@@ -3108,8 +3108,21 @@ License-Reference: /usr/share/common-licenses/GPL-3
 @media(max-width:500px){.ar107-numbered .ar107-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ar107-numbered .ar107-picker{grid-template-columns:repeat(auto-fit,minmax(min(100%,61px),1fr))}.ar107-numbered .ar107-duo{grid-template-columns:1fr}.ar107-numbered .ar107-controls{gap:6px}.ar107-numbered .ar107-controls label{font-size:.85rem}.ar107-numbered .ar107-grid .ar107-glyph{font-size:2rem}.ar107-numbered .ar88-form .ar88-muted{font-size:.76rem}.ar107-numbered .ar107-segments{grid-template-columns:repeat(3,minmax(0,1fr))}.ar107-numbered .ar107-bar{padding:8px 3px}}
 </style><style>.g108-numbered .study-categories button{text-align:left;white-space:normal;line-height:1.5;overflow-wrap:anywhere;min-height:46px}.g108-numbered .de-intro h3,.g108-numbered .de-lesson-nav button{overflow-wrap:anywhere}</style><meta name="gengo-version" content="1.115">
 <!-- Curriculum audit: 45 languages, 1721 lessons; numbering verified, runtime/audio not verified. -->
-</head>
-<body>
+<style>.g116-panel{margin:14px 0;padding:14px;border:1px solid #61788a66;border-radius:14px}.g116-panel h2{font-size:1.05rem;margin:0 0 12px}.g116-row{margin:9px 0}.g116-head{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}.g116-row progress{width:100%;height:8px;accent-color:#42b88c}.g116-check{display:flex;align-items:center;gap:10px;padding:12px 0;font-size:.9rem;cursor:pointer}.g116-check input{width:20px;height:20px;accent-color:#42b88c;flex-shrink:0}.g116-done::after{content:' ✓';color:#42b88c}.g116-home{display:block;font-size:.72rem}.g116-panel small{opacity:.8;font-size:.75rem}</style><style>.g117-panel{margin:12px 0}.g117-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0}.g117-info{min-width:0;flex:1}.g117-link{display:block;color:inherit;text-decoration:none;overflow-wrap:anywhere}.g117-resume{display:block;margin:6px 0;padding:10px;border:1px solid currentColor;border-radius:10px;font-size:.9em}.g117-star{min-width:44px;min-height:44px;font-size:24px;color:#ffc975;background:transparent;border:1px solid currentColor;border-radius:10px}.g117-list{margin-bottom:12px}.g117-panel h2{font-size:1.1rem;margin:8px 0}</style><style>.g118-quiz label{display:grid;gap:5px;margin:12px 0}.g118-quiz select,.g118-button{font:inherit;padding:10px;border:1px solid #8293a5;border-radius:9px;background:transparent;color:inherit}.g118-button{margin:5px 0;cursor:pointer}.g118-options{display:grid;gap:5px}.g118-correct{outline:2px solid #26966b}.g118-wrong{outline:2px solid #c44}.g118-quiz [hidden]{display:none!important}</style><style id="g121-theme-css">
+html[data-appearance="light"]{color-scheme:light;--bg:#f4f7fa!important;--panel:#ffffff!important;--ink:#172b3c!important;--muted:#4b6071!important;--deep:#e1eaf2!important;--tint:#e8f0f6!important;--a:#245e79!important;--gold:#245e79!important;--edge:#829aaa!important;--border:#829aaa!important}
+html[data-appearance="light"] .home-language{--a:#245e79;--gold:#245e79;--tint:#e8f0f6;--edge:#829aaa;--border:#829aaa}
+html[data-appearance="light"] .vocab-mastery button.known{color:#21633e}html[data-appearance="light"] .vocab-mastery button[aria-pressed=true].known{color:#c0f6d2}html[data-appearance="light"] .error{color:#9b302a}
+html[data-appearance="light"] .primary,html[data-appearance="light"] .study-mode button[aria-pressed=true]{color:white}
+.g121-appearance{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 14px;color:var(--ink);font-size:13px}.g121-appearance select{background:var(--panel);color:var(--ink);border:1px solid var(--edge);border-radius:8px;padding:8px;min-height:40px;max-width:100%}
+</style><script id="g121-theme-script">
+(()=>{const key='gengo:appearance:v1',mq=matchMedia('(prefers-color-scheme: dark)');let mode='dark';try{const saved=localStorage.getItem(key);if(['dark','light','system'].includes(saved))mode=saved}catch{}function apply(){const theme=mode==='system'?(mq.matches?'dark':'light'):mode;document.documentElement.dataset.appearance=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#08131f':'#f4f7fa');document.querySelectorAll('.g121-appearance select').forEach(x=>x.value=mode)}apply();mq.addEventListener?.('change',apply);document.addEventListener('DOMContentLoaded',()=>{for(const root of document.querySelectorAll('main')){const header=root.querySelector(':scope > header');if(!header)continue;const label=document.createElement('label');label.className='g121-appearance';label.append('画面テーマ ');const select=document.createElement('select');select.setAttribute('aria-label','画面テーマ');for(const [value,text] of [['dark','ダーク'],['light','ライト'],['system','端末設定に合わせる']]){const opt=document.createElement('option');opt.value=value;opt.textContent=text;select.append(opt)}select.value=mode;select.onchange=()=>{mode=select.value;try{localStorage.setItem(key,mode)}catch{}apply()};label.append(select);header.after(label)}apply()})})();
+</script>
+<style>.vocab-pron-controls{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}.vocab-pron-button{width:auto!important;min-width:44px;min-height:40px;padding:5px 9px!important;white-space:nowrap;font-size:12px!important}.vocab-form-row{flex-wrap:wrap}</style>
+<style>.g123-filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:12px 0}.g123-filters label{display:grid;gap:4px;flex:1 1 135px}.g123-filters select{width:100%;min-width:0}.g123-filters button{flex:1 1 135px}</style>
+<style>
+.g124-tools{display:flex;align-items:center;gap:6px;margin-left:auto;position:relative}.g124-icon,.g124-theme summary{cursor:pointer;min-width:40px;min-height:40px;display:grid;place-items:center;font-size:20px;padding:4px 8px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit}.g124-theme{position:relative}.g124-theme summary{list-style:none}.g124-theme summary::-webkit-details-marker{display:none}.g124-theme select{position:absolute;right:0;top:100%;z-index:20;min-width:170px}.g124-dialog{max-width:min(92vw,600px);max-height:85vh;overflow:auto;border:1px solid #71899a;border-radius:14px;background:var(--panel,#142534);color:inherit;padding:12px}.g124-dialog::backdrop{background:#0009}.g124-dialog>.g124-icon{margin-left:auto}.g124-dialog .g124-stats{margin:0;border:0;padding:8px}.g124-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.g124-metrics div{display:grid;gap:4px}.g124-metrics strong{font-size:1.25rem}.g124-progress{margin:8px 0}.g124-progress summary{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:12px}.g124-progress summary progress{flex:1;min-width:30px;height:6px}.g124-progress .g116-panel{margin:6px 0;padding:10px}.g124-progress .g116-panel h2{display:none}#menuView>.g117-panel{display:flex;align-items:center;gap:8px;border:0;padding:0;margin:4px 0}#menuView>.g117-panel .g117-row{margin:0;padding:0}#menuView>.g117-panel .g117-resume{font-size:12px}#homeView>.g117-panel:empty,#japanView>.g117-panel:empty{display:none}#homeView>.g117-panel,#japanView>.g117-panel{padding:8px;margin:6px 0}#homeView .g117-list,#japanView .g117-list{display:flex;overflow-x:auto;gap:8px}#homeView .g117-row,#japanView .g117-row{flex:0 0 auto;max-width:200px}#homeView .g117-panel h2,#japanView .g117-panel h2{font-size:12px;margin:4px 0}
+</style><style> .g116-panel progress,.g124-progress progress,.g125-row progress{appearance:none;-webkit-appearance:none;width:100%;height:8px;border:0;border-radius:20px;background:#81939e40;overflow:hidden;accent-color:#28b76e}.g124-progress summary progress{width:auto;flex:1}.g116-panel progress::-webkit-progress-bar,.g124-progress progress::-webkit-progress-bar{background:#81939e40;border-radius:20px}.g116-panel progress::-webkit-progress-value,.g124-progress progress::-webkit-progress-value{background:#28b76e;border-radius:20px}.g116-panel progress::-moz-progress-bar,.g124-progress progress::-moz-progress-bar{background:#28b76e;border-radius:20px}.g125-row{margin:10px 0}.g125-row .g116-head{display:flex;justify-content:space-between;gap:8px;font-size:13px}.g124-stats .g124-metrics{margin:16px 0}.g124-stats>small{font-size:11px;opacity:.8}</style></head>
+<body class="g126-locked"><style>body.g126-locked > :not(#g126Gate):not(script):not(style){display:none!important}#g126Gate{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#08131f;color:#eef5ff;padding:20px;overflow:auto}#g126Gate[hidden]{display:none!important}.g126-card{width:min(100%,390px);padding:24px;border:1px solid #40566b;border-radius:18px;background:#142638;display:grid;gap:12px}.g126-card input,.g126-card button{padding:12px;border-radius:8px;font:inherit}.g126-card input{width:100%;background:#fff;color:#142638}.g126-card button{cursor:pointer}.g126-account{position:fixed;bottom:12px;right:12px;z-index:90;background:#142638;color:white;border:1px solid #65798b;border-radius:12px;padding:9px 12px}.g126-account button{margin:4px;padding:8px}.g126-account summary{cursor:pointer}</style><section id="g126Gate"><form class="g126-card" id="g126Form"><h1>GENGO</h1><p>自分の学習記録にログイン</p><label>メールアドレス<input id="g126Email" type="email" autocomplete="username" required></label><label>パスワード<input id="g126Pass" type="password" autocomplete="current-password" required></label><button id="g126Submit" disabled>ログイン</button><button type="button" id="g126Reset" disabled>パスワードを忘れた場合</button><p id="g126Status" role="status">接続確認中…</p></form></section>
 <main id="homeView" class="home-shell">
     <header class="home-masthead">
       <div class="home-mark" aria-hidden="true">言</div>
@@ -3449,6 +3462,57 @@ License-Reference: /usr/share/common-licenses/GPL-3
 const LANGUAGES={"khmer":["ភាសាខ្មែរ","クメール語","km"],"german":["Deutsch","ドイツ語","de"],"tagalog":["Tagalog","タガログ語","tl"],"english":["American English","アメリカ英語","en-US"],"thai":["ภาษาไทย","タイ語","th"],"vietnamese":["Tiếng Việt","ベトナム語","vi"],"chinese":["普通话","中国語（普通話）","zh-CN"],"korean":["한국어","韓国語","ko"],"polish":["Polski","ポーランド語","pl"],"italian":["Italiano","イタリア語","it"],"spanish":["Español (España)","スペイン語（スペイン式）","es-ES"],"french":["Français","フランス語","fr"],"russian":["Русский","ロシア語","ru"],"turkish":["Türkçe","トルコ語","tr"],"portuguese":["Português (Brasil)","ポルトガル語（ブラジル）","pt-BR"],"arabic":["العربية الفصحى","アラビア語（標準）","ar"],"greek":["Ελληνικά","ギリシャ語","el"],"hindi":["हिन्दी","ヒンディー語","hi"],"mongolian":["Монгол хэл","モンゴル語","mn-Cyrl"],"cantonese":["廣東話","広東語","yue-Hant"],"lao":["ພາສາລາວ","ラオス語","lo"],"burmese":["မြန်မာဘာသာ","ミャンマー語","my"],"kannada":["ಕನ್ನಡ","カンナダ語","kn"],"indonesian":["Bahasa Indonesia","インドネシア語","id"],"malay":["Bahasa Melayu","マレー語","ms"],"danish":["Dansk","デンマーク語","da"],"swedish":["Svenska","スウェーデン語","sv"],"finnish":["Suomi","フィンランド語","fi"],"hungarian":["Magyar","ハンガリー語","hu"],"romanian":["Română","ルーマニア語","ro"],"english-uk":["British English","イギリス英語","en-GB"],"english-au":["Australian English","オーストラリア英語","en-AU"],"jp-ainu":["アイヌ語","日本の言語・方言：北海道","ain"],"jp-hokkaido":["北海道弁","日本の言語・方言：北海道","ja"],"jp-tsugaru":["津軽弁","日本の言語・方言：東北","ja"],"jp-nanbu":["南部弁","日本の言語・方言：東北","ja"],"jp-akita":["秋田弁","日本の言語・方言：東北","ja"],"jp-yamagata":["山形弁","日本の言語・方言：東北","ja"],"jp-sendai":["仙台弁","日本の言語・方言：東北","ja"],"jp-fukushima":["福島弁","日本の言語・方言：東北","ja"],"jp-ibaraki":["茨城弁","日本の言語・方言：関東","ja"],"jp-tochigi":["栃木弁","日本の言語・方言：関東","ja"],"jp-gunma":["群馬弁","日本の言語・方言：関東","ja"],"jp-edo":["江戸弁","日本の言語・方言：関東","ja"],"jp-niigata":["新潟弁","日本の言語・方言：中部","ja"],"jp-shinshu":["信州弁","日本の言語・方言：中部","ja"],"jp-koshu":["甲州弁","日本の言語・方言：中部","ja"],"jp-nagoya":["名古屋弁","日本の言語・方言：中部","ja"],"jp-toyama":["富山弁","日本の言語・方言：中部","ja"],"jp-kanazawa":["金沢弁","日本の言語・方言：中部","ja"],"jp-osaka":["大阪弁","日本の言語・方言：近畿","ja"],"jp-kyoto":["京都弁","日本の言語・方言：近畿","ja"],"jp-kobe":["神戸弁","日本の言語・方言：近畿","ja"],"jp-nara":["奈良弁","日本の言語・方言：近畿","ja"],"jp-kishu":["紀州弁","日本の言語・方言：近畿","ja"],"jp-okayama":["岡山弁","日本の言語・方言：中国","ja"],"jp-hiroshima":["広島弁","日本の言語・方言：中国","ja"],"jp-izumo":["出雲弁","日本の言語・方言：中国","ja"],"jp-yamaguchi":["山口弁","日本の言語・方言：中国","ja"],"jp-awa":["阿波弁","日本の言語・方言：四国","ja"],"jp-sanuki":["讃岐弁","日本の言語・方言：四国","ja"],"jp-iyo":["伊予弁","日本の言語・方言：四国","ja"],"jp-tosa":["土佐弁","日本の言語・方言：四国","ja"],"jp-hakata":["博多弁","日本の言語・方言：九州","ja"],"jp-kitakyushu":["北九州弁","日本の言語・方言：九州","ja"],"jp-saga":["佐賀弁","日本の言語・方言：九州","ja"],"jp-nagasaki":["長崎弁","日本の言語・方言：九州","ja"],"jp-kumamoto":["熊本弁","日本の言語・方言：九州","ja"],"jp-oita":["大分弁","日本の言語・方言：九州","ja"],"jp-miyazaki":["宮崎弁","日本の言語・方言：九州","ja"],"jp-kagoshima":["鹿児島弁","日本の言語・方言：九州","ja"],"jp-amami":["奄美語","日本の言語・方言：奄美・沖縄","ja"],"jp-kunigami":["国頭語","日本の言語・方言：奄美・沖縄","ja"],"jp-uchinaaguchi":["ウチナーグチ","日本の言語・方言：奄美・沖縄","ryu"],"jp-miyako":["宮古語","日本の言語・方言：奄美・沖縄","ja"],"jp-yaeyama":["八重山語","日本の言語・方言：奄美・沖縄","ja"],"jp-yonaguni":["与那国語","日本の言語・方言：奄美・沖縄","ja"],"swahili":["Kiswahili","スワヒリ語","sw"],"afrikaans":["Afrikaans","アフリカーンス語","af"],"zulu":["isiZulu","ズールー語","zu"],"xhosa":["isiXhosa","コーサ語","xh"],"amharic":["አማርኛ","アムハラ語","am"],"yoruba":["Yorùbá","ヨルバ語","yo"],"hausa":["Hausa","ハウサ語","ha"],"somali":["Soomaali","ソマリ語","so"],"quechua":["Runasimi","ケチュア語（南部・クスコ系）","qu"],"guarani":["Avañe’ẽ","グアラニー語（パラグアイ）","gn"],"aymara":["Aymar aru","アイマラ語（ボリビア系）","ay"],"spanish-la":["Español latinoamericano","スペイン語（中南米式）","es-419"],"taiwan-mandarin":["臺灣華語","台湾華語","zh-TW"],"jp-classical":["古語（古文）","日本語の歴史・古典","ja"]};
 const OWNER="iGuusb6KLuRgFwE7clEkCxUBYmE3";
 const config={apiKey:"AIzaSyBEDFS368snv2Vd8C69TlRGu4Ob8RuJ1kE",authDomain:"gengo-45244.firebaseapp.com",projectId:"gengo-45244",storageBucket:"gengo-45244.firebasestorage.app",messagingSenderId:"588788553193",appId:"1:588788553193:web:963bbb526109a6b54b6778"};
+
+const MEMBERS126=new Set([OWNER,"BC2pS46obGdqHeLJkdcgjXX98FU2"]);
+const gate126=document.getElementById('g126Gate'), status126=document.getElementById('g126Status');
+const base126="https://www.gstatic.com/firebasejs/13.5.1/";
+let app126,auth126,A126;
+const user126=await new Promise(resolve=>{(async()=>{try{
+ const M=await import(base126+'firebase-app.js'); A126=await import(base126+'firebase-auth.js'); app126=M.initializeApp(config);auth126=A126.getAuth(app126);await auth126.authStateReady();
+ const email=document.getElementById('g126Email'),pass=document.getElementById('g126Pass'),submit=document.getElementById('g126Submit'),reset=document.getElementById('g126Reset');
+ submit.disabled=reset.disabled=false;status126.textContent='';
+ document.getElementById('g126Form').onsubmit=async e=>{e.preventDefault();submit.disabled=true;try{const r=await A126.signInWithEmailAndPassword(auth126,email.value.trim(),pass.value);if(!MEMBERS126.has(r.user.uid)){await A126.signOut(auth126);status126.textContent='利用が許可されていないアカウントです。'}}catch{status126.textContent='ログインできません。メールアドレス・パスワードを確認してください。'}finally{pass.value='';submit.disabled=false}};
+ reset.onclick=async()=>{if(!email.validity.valid||!email.value){status126.textContent='メールアドレスを入力してください。';return}try{await A126.sendPasswordResetEmail(auth126,email.value.trim());status126.textContent='再設定メールの送信を受け付けました。'}catch{status126.textContent='送信できませんでした。時間をおいて再試行してください。'}};
+ A126.onAuthStateChanged(auth126,u=>{if(u&&MEMBERS126.has(u.uid)){resolve(u)}else if(u){A126.signOut(auth126).catch(()=>{});status126.textContent='利用が許可されていないアカウントです。'}});
+ }catch{status126.textContent='Firebaseに接続できません。ネット接続を確認し、再読み込みしてください。'}})()});
+const uid126=user126.uid, prefix126='gengo:account:v1:'+uid126+':', raw126=window.localStorage;
+// Preserve legacy records; copy only to the original owner's namespace, once per browser.
+try{if(uid126===OWNER&&!raw126.getItem(prefix126+'migration')){const keys=Array.from({length:raw126.length},(_,i)=>raw126.key(i));for(const k of keys){if(k&&/^(gengo:study:|gengo:vocab:mastery:)/.test(k)&&raw126.getItem(prefix126+k)===null)raw126.setItem(prefix126+k,raw126.getItem(k));}raw126.setItem(prefix126+'migration','1')}}catch{}
+const scoped126={getItem:k=>raw126.getItem(prefix126+k),setItem:(k,v)=>raw126.setItem(prefix126+k,v),removeItem:k=>raw126.removeItem(prefix126+k),get keys(){return Array.from({length:raw126.length},(_,i)=>raw126.key(i)).filter(k=>k&&k.startsWith(prefix126)&&k!==prefix126+'migration').map(k=>k.slice(prefix126.length))},get length(){return this.keys.length},key(i){return this.keys[i]??null}};
+const account126=document.createElement('details');account126.className='g126-account';const summary126=document.createElement('summary');summary126.textContent=uid126===OWNER?'こうすけ':'アル';account126.append(summary126);const out126=document.createElement('button'),pw126=document.createElement('button');out126.textContent='ログアウト';pw126.textContent='パスワード再設定';account126.append(out126,pw126);document.body.append(account126);
+out126.onclick=async()=>{try{await Promise.race([sync127?.flush(),new Promise(r=>setTimeout(r,2500))]);await A126.signOut(auth126);location.reload()}catch{alert('ログアウトできませんでした。')}};
+pw126.onclick=async()=>{if(!confirm('登録メールアドレスにパスワード再設定リンクを送りますか？'))return;try{await A126.sendPasswordResetEmail(auth126,user126.email);alert('再設定メールを送信しました。')}catch{alert('送信できませんでした。')}};
+A126.onAuthStateChanged(auth126,u=>{if(u?.uid!==uid126){document.body.classList.add('g126-locked');location.reload()}});
+
+// GENGO v1.127: per-account cloud sync for study records; private notes already use Firestore.
+const sync127=await (async()=>{
+ const eligible=k=>/^(gengo:study:|gengo:vocab:mastery:)/.test(k);
+ const queueKey='gengo:sync127:pending:'+uid126;
+ const getPending=()=>{try{return JSON.parse(raw126.getItem(queueKey)||'{}')}catch{return {}}};
+ const putPending=q=>raw126.setItem(queueKey,JSON.stringify(q));
+ const originalSet=scoped126.setItem,originalRemove=scoped126.removeItem;
+ let fs,db127,collection127,busy=false,timer,remoteChanged=false;
+ const status=document.createElement('span');status.style.cssText='display:block;font-size:12px;padding:6px;';status.textContent='同期準備中';account126.append(status);
+ const refresh=document.createElement('button');refresh.type='button';refresh.textContent='同期して再読み込み';account126.append(refresh);
+ const active=()=>auth126.currentUser?.uid===uid126;
+ function enqueue(k,v){if(!eligible(k))return;const q=getPending();q[k]={value:v,token:crypto.randomUUID?.()||String(Date.now())+Math.random()};putPending(q);status.textContent='未同期の変更あり';schedule()}
+ function schedule(){clearTimeout(timer);timer=setTimeout(()=>flush(),350)}
+ async function flush(){if(busy||!fs||!active())return;busy=true;try{const q=getPending();for(const [k,item] of Object.entries(q)){if(!active())break;const ref=fs.doc(collection127,encodeURIComponent(k));if(item.value!==null&&new TextEncoder().encode(item.value).length>900000)throw Error('record too large');await fs.setDoc(ref,{key:k,value:item.value,updatedAt:fs.serverTimestamp()});const latest=getPending();if(latest[k]?.token===item.token){delete latest[k];putPending(latest)}}status.textContent=Object.keys(getPending()).length?'未同期の変更あり':remoteChanged?'別端末の変更あり・再読み込み':'クラウド同期済み'}catch(e){status.textContent='同期保留・端末に保存済み'}finally{busy=false;if(Object.keys(getPending()).length&&navigator.onLine){clearTimeout(timer);timer=setTimeout(flush,15000)}}}
+ scoped126.setItem=(k,v)=>{originalSet(k,v);enqueue(k,String(v))};scoped126.removeItem=k=>{originalRemove(k);enqueue(k,null)};
+ refresh.onclick=async()=>{if(!active())return;await Promise.race([flush(),new Promise(r=>setTimeout(r,2500))]);location.reload()};
+ window.addEventListener('online',schedule);window.addEventListener('pagehide',()=>{if(typeof timeSave128==='function')timeSave128();flush()});
+ try{fs=await import(base126+'firebase-firestore.js');db127=fs.getFirestore(app126);collection127=fs.collection(db127,'users',uid126,'studyRecords');
+ const snap=await Promise.race([fs.getDocsFromServer(collection127),new Promise((_,reject)=>setTimeout(()=>reject(Error('timeout')),4500))]);
+ if(!active())return;
+ const pending=getPending(), remote=new Map();for(const d of snap.docs){const x=d.data();if(typeof x.key==='string'&&eligible(x.key)&&(typeof x.value==='string'||x.value===null))remote.set(x.key,x.value)}
+ for(const [k,v] of remote){if(Object.hasOwn(pending,k))continue;if(v===null)originalRemove(k);else originalSet(k,v)}
+ for(const k of scoped126.keys){if(eligible(k)&&!remote.has(k)&&!Object.hasOwn(pending,k))enqueue(k,scoped126.getItem(k))}
+ status.textContent=Object.keys(getPending()).length?'未同期の変更あり':'クラウド同期済み';
+ fs.onSnapshot(collection127,{includeMetadataChanges:true},ss=>{if(ss.metadata.fromCache||!active())return;const q=getPending();remoteChanged=ss.docs.some(d=>{const x=d.data();return typeof x.key==='string'&&eligible(x.key)&&!Object.hasOwn(q,x.key)&&scoped126.getItem(x.key)!==x.value});if(remoteChanged)status.textContent='別端末の変更あり・再読み込み'},()=>{status.textContent='同期保留・端末に保存済み'});
+ }catch(e){status.textContent='同期保留・端末に保存済み';}
+ schedule();return {flush};
+})();
+
 const $=id=>document.getElementById(id),params=new URLSearchParams(location.search);
 const selected=params.get("lang");
 const hasLanguage=Object.prototype.hasOwnProperty.call(LANGUAGES, selected);
@@ -3523,15 +3587,15 @@ function reviewText(f){return f.review==="reference"?"参考語・暗記保留":
 function vocabUsage(v){let base=v.notes?.[isEnglish?"english":isSpanish?"spanish":lang]||"";const sp=isSpanish&&SPANISH_VARIANTS[v.id];if(sp){const msg="スペイン: "+sp[0]+" / 中南米: "+sp[1]+"（国・地域で用法は異なります）";base=base?base+"\n"+msg:msg}const a=isEnglish&&ENGLISH_VARIANTS[v.id];if(a){const msg="米: "+a[0]+" / 英: "+a[1]+" / 豪: "+a[2]+"（地域での代表的な用法・重複あり）";base=base?base+"\n"+msg:msg}return base}
 let activeSound=null;
 const player=$("vocabAudio");
-function stopSound(){player.pause();player.removeAttribute("src");player.load();if(activeSound)activeSound.classList.remove("playing");activeSound=null}
+function stopSound(){if(typeof PRON_LANG!=="undefined")stopPronunciation();player.pause();player.removeAttribute("src");player.load();if(activeSound)activeSound.classList.remove("playing");activeSound=null}
 function vocabNotice(message,error=false){$("vocabNotice").textContent=message;$("vocabNotice").classList.toggle("error",error)}
 const progressKey="gengo:vocab:mastery:v1:"+(isEnglish?"english":isSpanish?"spanish":lang);
 let storageOK=true,learned=new Set(),revealed=new Set(),dictionary=true,vocabLimit=40;
 function loadMastery(){
- try{const raw=JSON.parse(localStorage.getItem(progressKey)||"[]");learned=new Set(Array.isArray(raw)?raw.filter(x=>typeof x==="string"):[])}
+ try{const raw=JSON.parse(scoped126.getItem(progressKey)||"[]");learned=new Set(Array.isArray(raw)?raw.filter(x=>typeof x==="string"):[])}
  catch(e){storageOK=false}
 }
-function saveMastery(){try{localStorage.setItem(progressKey,JSON.stringify([...learned]));storageOK=true}catch(e){storageOK=false}updateMastery()}
+function saveMastery(){try{scoped126.setItem(progressKey,JSON.stringify([...learned]));storageOK=true}catch(e){storageOK=false}updateMastery()}
 function updateMastery(){
  const available=LANGUAGE_VOCAB.filter(v=>vocabEntry(v)),total=available.length,done=available.filter(v=>learned.has(v.id)&&!itemNeedsReview(v)).length;
  $("masteryCount").textContent="覚えた "+done+" / "+total+" 件";
@@ -3558,6 +3622,7 @@ function createDialectExample(v){
  original.append(document.createTextNode(e.before),focus,document.createTextNode(e.after));
  const translation=document.createElement("p");translation.className="vocab-example-translation";translation.lang="ja";translation.textContent=isClassical?"現代語訳："+e.standard:isDomestic?e.standard:"日本語訳："+e.standard;
  box.append(label,original,translation);
+ if(!isDomestic){const controls=document.createElement("div");controls.className="vocab-pron-controls";const text=original.textContent;controls.append(makeVocabPronButton(text,1,"sentence"),makeVocabPronButton(text,.75,"sentence"));box.insertBefore(controls,translation);}
  if(e.note){const note=document.createElement("p");note.className="vocab-example-note";note.textContent=e.note;box.append(note)}
  return box;
 }
@@ -3586,8 +3651,9 @@ function renderVocab(reset=true){
    const word=document.createElement("button");word.type="button";word.className="vocab-word";word.lang=LANGUAGES[lang][2];word.textContent=f.word;if(lang==="arabic")word.dir="rtl";
    const sound=document.createElement("button");sound.type="button";sound.className="sound-icon";sound.textContent="▷";sound.setAttribute("aria-label",f.word+" の発音を再生");
    if(isDomestic){sound.hidden=!dictionary;word.disabled=!dictionary;if(dictionary){word.onclick=sound.onclick=()=>playWord(f.audioId,sound);sound.title=word.title="音声ファイル追加後に再生できます"}else word.title="辞書モードで音声を再生"}else if(needsReview(f)||needsReview(entry)){sound.disabled=true;word.disabled=true;sound.title=word.title="訳と発音の確認が済むまで再生は保留";}
-   else {word.onclick=sound.onclick=()=>playWord(f.audioId,sound);}
-   row.append(word,sound);form.append(row);
+   else {word.onclick=sound.onclick=()=>playVocabPronunciation(f.word,1,"word");sound.textContent="▶";}
+   if(!isDomestic){const slow=makeVocabPronButton(f.word,.75,"word");slow.disabled=sound.disabled;row.append(word,sound,slow);}
+   if(isDomestic)row.append(word,sound);form.append(row);
    const detail=document.createElement("div");detail.className="vocab-form-detail";
    detail.textContent=[f.pos+(f.posStatus==="provisional"?"（仮分類）":f.posStatus==="reviewed"?(f.review==="checked"?"":"（分類見直し・未照合）"):"（文法資料参照・個別未照合）"),vocabGender[f.gender]||"",reviewText(f)].filter(Boolean).join(" · ");form.append(detail);
    if(f.usage){const desc=document.createElement("div");desc.className="vocab-form-usage";desc.textContent=f.usage;form.append(desc)}
@@ -3596,7 +3662,7 @@ function renderVocab(reset=true){
    answer.append(form);
   }
   // Preserve earlier combined audio file separately for split legacy entries.
-  if(!isClassical&&fs.length>1&&entry.word.includes(" / ")&&!needsReview(entry)){
+  if(isDomestic&&!isClassical&&fs.length>1&&entry.word.includes(" / ")&&!needsReview(entry)){
    const legacy=document.createElement("button");legacy.className="vocab-legacy-audio";legacy.type="button";legacy.textContent="既存のまとめ音声";legacy.onclick=()=>playWord(v.id,legacy);answer.append(legacy);
   }
   const meta=document.createElement("span");meta.className="vocab-meta";const usage=document.createElement("p");usage.className="vocab-usage";usage.textContent=vocabUsage(v);
@@ -3620,6 +3686,10 @@ function renderVocab(reset=true){
 }
 function setMode(value){dictionary=value;revealed.clear();stopSound();vocabNotice("");$("studyMode").setAttribute("aria-pressed",String(!value));$("dictionaryMode").setAttribute("aria-pressed",String(value));renderVocab();window.scrollTo(0,0)}
 $("studyMode").onclick=()=>setMode(false);$("dictionaryMode").onclick=()=>setMode(true);
+function playVocabPronunciation(text,rate,kind){
+ stopSound();vocabNotice("");if(!PRON_LANG[lang]){vocabNotice("この言語の音声設定がありません。",true);return;}return playPronunciation(lang,text,rate,kind);
+}
+function makeVocabPronButton(text,rate,kind){const b=document.createElement("button");b.type="button";b.className="sound-icon vocab-pron-button";b.textContent=rate<.8?"ゆっくり":"▶ 通常";b.setAttribute("aria-label",text+(rate<.8?" をゆっくり再生":" を通常速度で再生"));b.onclick=()=>playVocabPronunciation(text,rate,kind);return b;}
 function playWord(id,button){
  stopSound();vocabNotice("");activeSound=button;button.classList.add("playing");
  player.src="audio/vocab/"+(lang==="english"&&ENGLISH_VARIANTS[id]?"english-us":lang)+"/"+id+".mp3";
@@ -3988,7 +4058,7 @@ setupReview();
 
 
 
-function owner(){return auth?.currentUser?.uid===OWNER}
+function owner(){return auth?.currentUser?.uid===uid126}
 function status(message,error=false){$("status").textContent=message;$("status").classList.toggle("error",error)}
 function errorText(e){if(e?.code==="auth/invalid-credential"||e?.code==="auth/wrong-password"||e?.code==="auth/user-not-found")return "メールアドレスまたはパスワードが正しくありません。";if(e?.code==="permission-denied")return "アクセス権限がありません。Firebaseのルールを確認してください。";if(e?.code==="auth/too-many-requests")return "試行回数が多すぎます。時間をおいて再試行してください。";if(e?.code==="auth/network-request-failed"||e?.code==="unavailable")return "通信できません。接続を確認して再試行してください。";if(e?.code==="auth/operation-not-allowed")return "メール／パスワード認証が有効になっていません。";return "操作できませんでした。"+(e?.code?"（"+e.code+"）":"")}
 function isSafeColor(v){return /^#[\da-f]{3,8}$/i.test(v)||/^rgba?\([\d\s.,%]+\)$/i.test(v)||/^(transparent|black|white|red|blue|green|yellow|purple|orange)$/i.test(v)}
@@ -4041,10 +4111,10 @@ $("passwordForm").onsubmit=async e=>{e.preventDefault();if(saving||!action||!own
 $("saveNote").onclick=()=>{const title=$("noteTitle").value.trim(),body=sanitize($("editor").innerHTML),id=current?.id;if(!title||!plain(body).trim()){$("editError").textContent="タイトルと本文を入力してください。";return}if(new TextEncoder().encode(body).length>700000){$("editError").textContent="本文が長すぎます。複数のノートに分けてください。";return}
  askPassword(id?"編集内容を保存":"ノートを保存","保存するにはGENGOのパスワードを入力してください。",async()=>{const data={title,body,updatedAt:F.serverTimestamp()};if(id){await F.updateDoc(F.doc(collectionRef,id),data)}else{await F.addDoc(collectionRef,{...data,createdAt:F.serverTimestamp()})}dirty=false;current=null;show("notes")})};
 $("deleteNote").onclick=()=>{if(!current)return;const id=current.id;askPassword("ノートを削除","「"+current.title+"」を削除します。この操作は取り消せません。",async()=>{await F.deleteDoc(F.doc(collectionRef,id));current=null;show("notes")})};
-$("login").onsubmit=async e=>{e.preventDefault();if(!ready||loginBusy)return;loginBusy=true;const b=$("login").querySelector("button");b.disabled=true;$("loginError").textContent="";try{const result=await A.signInWithEmailAndPassword(auth,$("email").value.trim(),$("loginPassword").value);if(result.user.uid!==OWNER){await A.signOut(auth);$("loginError").textContent="このアカウントにはノートのアクセス権限がありません。"}}catch(e){$("loginError").textContent=errorText(e)}finally{$("loginPassword").value="";b.disabled=false;loginBusy=false}};
+$("login").onsubmit=async e=>{e.preventDefault();if(!ready||loginBusy)return;loginBusy=true;const b=$("login").querySelector("button");b.disabled=true;$("loginError").textContent="";try{const result=await A.signInWithEmailAndPassword(auth,$("email").value.trim(),$("loginPassword").value);if(result.user.uid!==uid126){await A.signOut(auth);$("loginError").textContent="このアカウントにはノートのアクセス権限がありません。"}}catch(e){$("loginError").textContent=errorText(e)}finally{$("loginPassword").value="";b.disabled=false;loginBusy=false}};
 $("logout").onclick=async()=>{try{await A.signOut(auth)}catch(e){status(errorText(e),true)}};
-async function init(){try{const base="https://www.gstatic.com/firebasejs/13.5.1/";const [appModule,authModule,firestoreModule]=await Promise.all([import(base+"firebase-app.js"),import(base+"firebase-auth.js"),import(base+"firebase-firestore.js")]);A=authModule;F=firestoreModule;const app=appModule.initializeApp(config);extraFirebaseApp=app;auth=A.getAuth(app);db=F.getFirestore(app);collectionRef=F.collection(db,"languages",lang,"notes");ready=true;
- A.onAuthStateChanged(auth,user=>{if(unsubscribe){unsubscribe();unsubscribe=null}const allowed=user?.uid===OWNER;$("login").hidden=allowed;$("logged").hidden=!allowed;$("logout").hidden=!allowed;$("newNote").hidden=!allowed;if(!allowed){clearPrivate();clearWritingPrivate();clearExtraPrivate();status(user?"このアカウントは利用できません。":"");refreshWritingAccess();refreshExtraAccess();if(user)A.signOut(auth).catch(()=>{});return}
+async function init(){try{const base="https://www.gstatic.com/firebasejs/13.5.1/";const [appModule,authModule,firestoreModule]=await Promise.all([import(base+"firebase-app.js"),import(base+"firebase-auth.js"),import(base+"firebase-firestore.js")]);A=authModule;F=firestoreModule;const app=app126;extraFirebaseApp=app;auth=A.getAuth(app);db=F.getFirestore(app);collectionRef=privateRef126(lang);ready=true;
+ A.onAuthStateChanged(auth,user=>{if(unsubscribe){unsubscribe();unsubscribe=null}const allowed=user?.uid===uid126;$("login").hidden=allowed;$("logged").hidden=!allowed;$("logout").hidden=!allowed;$("newNote").hidden=!allowed;if(!allowed){clearPrivate();clearWritingPrivate();clearExtraPrivate();status(user?"このアカウントは利用できません。":"");refreshWritingAccess();refreshExtraAccess();if(user)A.signOut(auth).catch(()=>{});return}
  $("loginError").textContent="";refreshWritingAccess();refreshExtraAccess();status("ノートを読み込んでいます…");unsubscribe=F.onSnapshot(collectionRef,snap=>{notes=snap.docs.map(d=>({id:d.id,...d.data()}));loaded=true;status("");render()},e=>{status(errorText(e),true);$("newNote").hidden=true})});
  }catch(e){status("Firebaseに接続できません。ネット接続を確認してページを開き直してください。",true);writingConnectionFailed=true;refreshWritingAccess();refreshExtraAccess()}}
 // Private writing data use the existing owner-only /languages/{language}/notes/{noteId} rule.
@@ -4128,7 +4198,8 @@ async function confirmWritingUnlock(e){
  }catch(error){if(pendingWritingUnlock===request)$("writingLockError").textContent=writingError(error)}
  finally{writingUnlockBusy=false;$("writingLockConfirm").disabled=$("writingLockCancel").disabled=false}
 }
-function writingRef(kind){if(!WRITING_KINDS.includes(kind))throw new Error("invalid writing kind");return F.collection(db,"languages","__gengo_writing_"+kind+"__"+lang,"notes")}
+function privateRef126(key){return uid126===OWNER?F.collection(db,"languages",key,"notes"):F.collection(db,"users",uid126,"languages",key,"notes")}
+function writingRef(kind){if(!WRITING_KINDS.includes(kind))throw new Error("invalid writing kind");return privateRef126("__gengo_writing_"+kind+"__"+lang)}
 function moveWritingLogin(which){
  const host=which==="tweet"?$("tweetLoginHost"):which==="diary"?$("diaryLoginHost"):["phrase","aiChat","audioDiary"].includes(which)?$(which+"LoginHost"):$("noteLoginHost");
  if($("login").parentElement!==host)host.append($("login"));
@@ -4430,8 +4501,8 @@ setupWriting();
 let extraFirebaseApp=null,extraEpoch=0,aiBusy=false,phraseEditId=null,phraseBusy=false;
 const extraState={phrase:{records:[],loaded:false,loading:false},aiChat:{records:[],loaded:false,loading:false}};
 const extraStatus=(kind,msg)=>$(kind+"Status").textContent=msg;
-const extraRef=kind=>F.collection(db,"languages","__gengo_extra_"+kind+"__"+lang,"notes");
-const extraDoc=(kind,id)=>F.doc(db,"languages","__gengo_extra_"+kind+"__"+lang,"notes",id);
+const extraRef=kind=>privateRef126("__gengo_extra_"+kind+"__"+lang);
+const extraDoc=(kind,id)=>F.doc(extraRef(kind),id);
 function extraError(kind,e){extraStatus(kind,errorText(e))}
 function extraValid(epoch){return owner()&&epoch===extraEpoch}
 async function loadExtraRecords(kind,force=false){
@@ -10655,7 +10726,177 @@ case"sunmoon":ar107SunMoon(p);break;case"article":ar107Article(p,arg);break;case
 function setupArabic107(){if(!hasLanguage||lang!=="arabic")return;let section=$("charactersView"),tabs=section.querySelector(".study-categories"),root=$("arabic88Phonetics"),body=$("arabic88PhoneticsContent"),rate=$("arabic88PhoneticsRate");$("charactersPlaceholder").hidden=true;root.hidden=false;section.classList.add("ar88-characters","de-characters","g101-numbered","ar107-numbered");rate.value="normal";rate.onchange=()=>ar88Rate=rate.value==="slow"?.65:.9;const cats=Object.keys(AR107_LESSONS);function go(cat){let idx=cats.indexOf(cat);if(idx>=0)tabs.children[idx]?.onclick()}function render(cat){body.replaceChildren();$("arabic88PhoneticsStatus").textContent="";let back=writingButton("‹ 学習項目一覧へ","secondary",()=>tabs.scrollIntoView({block:"start"}));back.classList.add("g101-menu-return");let h=ar88E("div","de-intro");h.append(ar88E("h3","",cat));body.append(back,h);for(let [k,...v] of AR107_LESSONS[cat]){switch(k){case"P":ar107P(body,v[0]);break;case"J":ar107Extra(body,v[0]);break;case"L":ar107Letter(body,+v[0],go);break;case"O":{let c=ar88E("section","ar107-old");ar88Render(c,v[0]);body.append(c);break}case"W":ar107Words(body,v[0].split(";").map(x=>x.split("~")));break;case"Q":{let opts=v[1].split("~");ar88Q(body,v[0],opts,opts[+v[2]],v[3]);break}}}let i=cats.indexOf(cat),nav=ar88E("div","de-lesson-nav");if(i>0)nav.append(writingButton("前へ： "+cats[i-1],"secondary",()=>go(cats[i-1])));if(i<cats.length-1)nav.append(writingButton("次へ： "+cats[i+1],"primary",()=>go(cats[i+1])));body.append(nav);let ref=ar88E("details","g102-sources");ref.append(ar88E("summary","","発音・表記の参考資料"));for(let [name,url] of AR107_REFS){let p=ar88E("p",""),a=ar88E("a","",name);a.href=url;a.target="_blank";a.rel="noopener noreferrer";p.append(a);ref.append(p)}ar107P(ref,"対象はMSA（現代標準アラビア語）。翻字・模式図は学習用の目安。実際の地域差や話者差がある。音声は従来の共通男性合成音声・オンデマンド生成とキャッシュを使用。単独音節や語末の読みには限界があるため、単語や文の音声も参照する。");body.append(ref)}for(let t of tabs.children){let prev=t.onclick;t.onclick=()=>{if(prev)prev();stopPronunciation();render(t.dataset.category);body.scrollIntoView({block:"start"})}}render(cats[0])}
 setupArabic107();
 
+// GENGO v1.116: shared learning progress; stable category keys, existing vocabulary mastery untouched.
+function setupProgress116(){
+ const prefix='gengo:study:progress:v1:';let failed=false;
+ function read(key,fallback){try{return JSON.parse(scoped126.getItem(key)||'null')??fallback}catch(e){failed=true;return fallback}}
+ function write(key,value){try{scoped126.setItem(key,JSON.stringify(value))}catch(e){failed=true}}
+ const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+ function row(name,stat){const r=el('div','g116-row'),head=el('div','g116-head');head.append(el('span','',name),el('span','',stat.total?`${stat.done} / ${stat.total} · ${Math.round(stat.done/stat.total*100)}%`:'教材準備中'));r.append(head);if(stat.total){const p=el('progress');p.max=stat.total;p.value=stat.done;p.setAttribute('aria-label',name);r.append(p)}return r}
+ if(!hasLanguage){for(const a of document.querySelectorAll('a[href*="lang="]')){const id=new URL(a.href,location.href).searchParams.get('lang');const stat=read(prefix+'summary:'+id,null);if(!stat||!a.closest('#homeView,#japanView'))continue;const small=el('small','g116-home',`文字・発音 ${stat.characters.done}/${stat.characters.total} · 語彙 ${stat.vocab.done}/${stat.vocab.total}`);a.append(small)}return}
+ const section=$('charactersView'),tabs=section.querySelector('.study-categories'),state=read(prefix+lang,{});const chars=new Set(Array.isArray(state.characters)?state.characters:[]),grammar=new Set(Array.isArray(state.grammar)?state.grammar:[]);
+ const panel=el('section','g116-panel');panel.append(el('h2','','学習進捗'));$('menuView').querySelector('.learning-menu').before(panel);
+ const charPanel=el('div','g116-panel');tabs.after(charPanel);const gramPanel=el('div','g116-panel');$('grammarCategories').after(gramPanel);
+ const grammarKey=l=>JSON.stringify([l.category,l.title,l.level||'']);
+ const lessons=GRAMMAR_LESSONS.filter(l=>l.lang===lang);
+ function characterTabs(){return [...tabs.querySelectorAll('button[data-category]')].filter(t=>!t.hidden)}
+ function stats(){const ct=$('charactersPlaceholder').hidden?characterTabs():[];const available=LANGUAGE_VOCAB.filter(v=>vocabEntry(v));return {characters:{total:ct.length,done:ct.filter(t=>chars.has(t.dataset.category)).length},vocab:{total:available.length,done:available.filter(v=>learned.has(v.id)&&!itemNeedsReview(v)).length},grammar:{total:lessons.length,done:lessons.filter(l=>grammar.has(grammarKey(l))).length}}}
+ function refresh(){const s=stats();panel.replaceChildren(el('h2','','学習進捗'),row('文字・発音',s.characters),row('単語帳',s.vocab),row('体系文法',s.grammar));write(prefix+'summary:'+lang,s);panel.append(el('small','',failed||!storageOK?'端末に保存できない場合があります。':'この端末・ブラウザに保存されます。米・英・豪／スペイン語2種の語彙進捗は従来通り共通です。'));for(const t of characterTabs())t.classList.toggle('g116-done',chars.has(t.dataset.category));charPanel.replaceChildren(row('文字・発音',s.characters));charPanel.hidden=!s.characters.total;const active=characterTabs().find(t=>t.getAttribute('aria-pressed')==='true')||characterTabs()[0];if(active&&s.characters.total){const label=el('label','g116-check'),check=el('input');check.type='checkbox';check.checked=chars.has(active.dataset.category);label.append(check,el('span','',active.textContent.trim()+' を学習済みにする'));check.onchange=()=>{check.checked?chars.add(active.dataset.category):chars.delete(active.dataset.category);save()};charPanel.append(label)}gramPanel.replaceChildren(row('体系文法',s.grammar));}
+ function save(){write(prefix+lang,{characters:[...chars],grammar:[...grammar]});refresh()}
+ function decorateGrammar(){const list=$('grammarLessons');const current=lessons.filter(l=>l.category===currentGrammarCategory);[...list.querySelectorAll('article.lesson-card')].forEach((card,i)=>{const l=current[i];if(!l||card.querySelector('.g116-check'))return;const key=grammarKey(l),label=el('label','g116-check'),check=el('input');check.type='checkbox';check.checked=grammar.has(key);label.append(check,el('span','','この教材を学習済みにする'));check.onchange=()=>{check.checked?grammar.add(key):grammar.delete(key);save()};card.append(label)})}
+ for(const t of characterTabs()){const old=t.onclick;t.onclick=function(e){if(old)old.call(this,e);refresh()}}
+ const oldGrammar=renderGrammar;renderGrammar=function(category){oldGrammar(category);decorateGrammar();refresh()};
+ const oldMastery=updateMastery;updateMastery=function(){oldMastery();refresh()};
+ decorateGrammar();refresh();
+}
+setupProgress116();
+
+// GENGO v1.117 — shared resume, recent languages and favourites.
+function setupNavigation117(){
+ const key='gengo:study:navigation:v1';let state={favorites:[],recent:[],last:{}};let storageFailed=false;
+ try{const x=JSON.parse(scoped126.getItem(key)||'null');if(x&&typeof x==='object'){state.favorites=Array.isArray(x.favorites)?x.favorites:[];state.recent=Array.isArray(x.recent)?x.recent:[];state.last=x.last&&typeof x.last==='object'?x.last:{}}}catch(e){storageFailed=true}
+ const valid=id=>Object.prototype.hasOwnProperty.call(LANGUAGES,id);
+ const labels={characters:'文字・発音',vocab:'単語帳',localVocab:'地域語彙',vocabHub:'語彙',grammar:'体系文法',grammarHub:'文法',classical:'古典教材',reading:'読み物',listening:'リスニング',conversation:'会話',patterns:'構文',grammarReference:'文法資料',synonyms:'類義語',examples:'例文',register:'表現の使い分け',grammarMistakes:'間違いやすい文法',speaking:'話す',writing:'作文',culture:'文化',games:'ゲーム',test:'テスト',expression:'表現'};
+ const E=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+ const save=()=>{try{scoped126.setItem(key,JSON.stringify(state))}catch(e){storageFailed=true}};
+ const name=id=>id.startsWith('jp-')?LANGUAGES[id][0]:LANGUAGES[id][1];
+ const link=(id,resume=false)=>{const a=E('a','g117-link');a.href='?lang='+encodeURIComponent(id)+(resume?'&resume=1':'');a.textContent=name(id);return a};
+ const desc=r=>r&&labels[r.view]?[labels[r.view],r.category].filter(Boolean).join(' ／ '):'学習メニュー';
+ function star(id,refresh){const b=E('button','g117-star');b.type='button';const update=()=>{const yes=state.favorites.includes(id);b.textContent=yes?'★':'☆';b.setAttribute('aria-pressed',String(yes));b.setAttribute('aria-label',name(id)+(yes?'をお気に入りから外す':'をお気に入りに追加'))};update();b.onclick=()=>{state.favorites=state.favorites.includes(id)?state.favorites.filter(x=>x!==id):[...state.favorites,id];save();update();refresh?.()};return b}
+ if(!hasLanguage){if(isComparePage)return;const root=$(isJapanPage?'japanView':'homeView'),panel=E('section','g116-panel g117-panel');root.querySelector('.home-masthead').after(panel);
+ function draw(){panel.replaceChildren();for(const [title,ids] of [['お気に入りの言語',state.favorites],['最近学習した言語',state.recent.slice(0,8)]]){if(!ids.some(valid))continue;panel.append(E('h2','',title));const list=E('div','g117-list');const selected=[...new Set(ids)].filter(valid);if(!selected.length)list.append(E('p','status','まだ登録されていません。'));for(const id of selected){const r=E('div','g117-row');const c=E('div','g117-info');c.append(link(id));if(state.last[id]){const a=link(id,true);a.textContent='続きから：'+desc(state.last[id]);a.classList.add('g117-resume');c.append(a)}r.append(c,star(id,draw));list.append(r)}panel.append(list)}if(storageFailed)panel.append(E('p','status','端末への保存ができない場合があります。'))}
+ draw();return}
+ const menu=$('menuView'),panel=E('section','g116-panel g117-panel');menu.querySelector('.learning-menu').before(panel);
+ function draw(){panel.replaceChildren();const r=E('div','g117-row'),b=star(lang,draw);r.append(b);panel.append(r);const last=state.last[lang];if(last&&labels[last.view]){const a=link(lang,true);a.textContent='続きから学習：'+desc(last);a.classList.add('g117-resume');a.onclick=e=>{e.preventDefault();restore(last)};panel.append(a)}if(storageFailed)panel.append(E('p','status','端末への保存ができない場合があります。'))}
+ function active(v){const root=$(views[v]);return root?.querySelector('.study-categories button[aria-pressed="true"]')?.dataset.category||''}
+ function record(v,category){if(!labels[v])return;state.last[lang]={view:v,category:category||'',at:Date.now()};state.recent=[lang,...state.recent.filter(x=>x!==lang)].slice(0,91);save();draw()}
+ const oldShow=show;show=function(v){oldShow(v);record(v,active(v))};
+ for(const v of ['characters','grammar']){const root=$(views[v]);root?.addEventListener('click',e=>{const t=e.target.closest('button[data-category]');if(t&&t.closest('.study-categories'))record(v,t.dataset.category)});const tabs=root?.querySelectorAll('.study-categories button[data-category]')||[];for(const t of tabs){const old=t.onclick;t.onclick=function(e){if(old)old.call(this,e);if(view===v)record(v,t.dataset.category)}}}
+ function restore(r){if(!r||!labels[r.view]||!views[r.view]||!$(views[r.view]))return;const v=r.view;const buttons={characters:'charactersBtn',vocab:'vocabBtn',grammar:'grammarBtn'};if(v==='vocab'){show(v);renderVocab()}else show(v);if(r.category){const t=[...$(views[v]).querySelectorAll('.study-categories button[data-category]')].find(x=>x.dataset.category===r.category);if(t)t.click()}record(v,active(v)||r.category)}
+ draw();if(new URLSearchParams(location.search).get('resume')==='1'){const last=state.last[lang];if(last)restore(last)}
+}
+setupNavigation117();
+
+// GENGO v1.119: shared vocabulary quiz, no new vocabulary or audio.
+function setupQuiz118(){
+ if(!hasLanguage)return;
+ const root=$('testView'), panel=document.createElement('section');panel.className='g116-panel g118-quiz';root.append(panel);
+ const E=(tag,txt)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e};
+ const button=(txt,fn)=>{const b=E('button',txt);b.type='button';b.className='g118-button';b.onclick=fn;return b};
+ const norm=x=>String(x||'').normalize('NFC').trim().toLocaleLowerCase();
+ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ const data=LANGUAGE_VOCAB.filter(v=>vocabEntry(v)?.word&&v.jp&&!itemNeedsReview(v)).map(v=>({id:v.id,jp:v.jp,word:vocabEntry(v).word,forms:vocabForms(v).map(f=>norm(f.word)),category:v.category,level:v.level,pos:vocabEntry(v).pos}));
+ let settings={},questions=[],index=0,answers=[];
+ const reviewKey='gengo:study:review:v1:'+lang;let review={},saveFailed=false;
+ try{const raw=JSON.parse(scoped126.getItem(reviewKey)||'{}');if(raw&&typeof raw==='object'&&!Array.isArray(raw))review=raw}catch(e){saveFailed=true}
+ const weak=x=>Number(review[x.id]?.streak||0)<2&&Number(review[x.id]?.wrong||0)>0;
+ function recordAnswer(id,ok){const r=review[id]||{wrong:0,right:0,streak:0};if(ok){r.right++;r.streak=Math.min(2,r.streak+1)}else{r.wrong++;r.streak=0}r.last=Date.now();review[id]=r;try{scoped126.setItem(reviewKey,JSON.stringify(review))}catch(e){saveFailed=true}}
+ function reviewList(){const list=data.filter(weak).sort((a,b)=>review[b.id].wrong-review[a.id].wrong);panel.replaceChildren(E('h3','苦手単語'),E('p',`復習対象：${list.length}語。2回連続正解で復習対象から外れます。`));if(saveFailed)panel.append(E('p','端末に保存できない場合があります。'));for(const x of list){const p=E('p',`${x.word} — ${x.jp} ／ 不正解 ${review[x.id].wrong}回・連続正解 ${review[x.id].streak}/2`);p.dir='auto';panel.append(p)}panel.append(button('苦手単語を復習',()=>{settings={...settings,review:'weak'};config()}),button('出題条件に戻る',config))}
+
+ function config(){panel.replaceChildren(E('h3','単語テスト'),E('p','既存の単語帳から出題します。要確認・暗記保留の語彙は除外します。'));const controls={};
+ function select(key,label,opts,def=''){const l=E('label',label),s=E('select');for(const [v,t] of opts){const o=E('option',t);o.value=v;s.append(o)}s.value=settings[key]??def;l.append(s);panel.append(l);controls[key]=s;s.onchange=()=>{settings[key]=s.value;count()};}
+ const values=k=>[...new Set(data.map(x=>x[k]).filter(Boolean))].sort().map(x=>[x,x]);
+ select('review','復習モード',[['','通常'],['weak','苦手単語のみ'],['priority','苦手単語を優先']]);select('category','カテゴリー',[['','すべて'],...values('category')]);select('level','レベル',[['','すべて'],...values('level')]);select('pos','品詞',[['','すべて'],...values('pos')]);select('mastery','暗記状況',[['','すべて'],['new','まだ覚えていない'],['known','覚えた']]);select('direction','出題方向',[['jp','日本語 → 学習言語'],['foreign','学習言語 → 日本語'],['mixed','ランダム']], 'mixed');select('count','問題数',[['5','5問'],['10','10問'],['20','20問'],['30','30問']],'10');
+ const status=E('p');status.setAttribute('role','status');panel.append(status);const start=button('テスト開始',()=>{settings=Object.fromEntries(Object.entries(controls).map(([k,s])=>[k,s.value]));let candidates=shuffle(pool());if(settings.review==='priority')candidates.sort((a,b)=>Number(weak(b))-Number(weak(a))||(weak(a)&&weak(b)?review[b.id].wrong-review[a.id].wrong:0));questions=candidates.map(make).filter(Boolean).slice(0,+settings.count);index=0;answers=[];if(questions.length)render();else count()});panel.append(start,button(`苦手単語一覧（${data.filter(weak).length}語）`,reviewList));
+ function pool(){return data.filter(x=>(controls.review.value!=='weak'||weak(x))&&['category','level','pos'].every(k=>!controls[k].value||x[k]===controls[k].value)&&(!controls.mastery.value||(controls.mastery.value==='known')===learned.has(x.id)))}
+ function count(){const n=pool().length;status.textContent=`対象語彙：${n}件（選択肢を作れない語は除外）`;start.disabled=!n||data.length<4}count();}
+ function make(x){const direction=settings.direction==='mixed'?(Math.random()<.5?'jp':'foreign'):settings.direction;const prompt=direction==='jp'?'jp':'word',answer=direction==='jp'?'word':'jp';const seen=new Set([norm(x[answer])]);const distract=[];for(const y of shuffle(data)){if(y.id===x.id||norm(y[prompt])===norm(x[prompt])||norm(y.jp)===norm(x.jp)||y.forms.some(f=>x.forms.includes(f))||seen.has(norm(y[answer])))continue;seen.add(norm(y[answer]));distract.push(y[answer]);if(distract.length===3)break}if(distract.length!==3)return null;return {id:x.id,prompt:x[prompt],correct:x[answer],options:shuffle([x[answer],...distract]),direction};}
+ function render(){if(index>=questions.length){result();return}const q=questions[index];panel.replaceChildren(E('h3',`第 ${index+1} / ${questions.length} 問`),E('p',q.direction==='jp'?'学習言語の意味に合う語を選択':'日本語の意味を選択'));const word=E('h2',q.prompt);word.dir='auto';panel.append(word);const opts=E('div');opts.className='g118-options';const feedback=E('p');feedback.setAttribute('role','status');let locked=false;for(const opt of q.options){const b=button(opt,()=>{if(locked)return;locked=true;const ok=opt===q.correct;answers.push({...q,selected:opt,ok});recordAnswer(q.id,ok);for(const c of opts.children){c.disabled=true;if(c.textContent===q.correct)c.classList.add('g118-correct');else if(c===b)c.classList.add('g118-wrong')}feedback.textContent=ok?'正解！':'不正解。正解：'+q.correct;next.hidden=false});b.dir='auto';opts.append(b)}const next=button(index+1===questions.length?'結果を見る':'次の問題',()=>{index++;render()});next.hidden=true;panel.append(opts,feedback,next,button('テストを終了',()=>{if(confirm('テストを終了しますか？'))config()}));}
+ function result(){const score=answers.filter(x=>x.ok).length;panel.replaceChildren(E('h3','テスト結果'),E('h2',`${score} / ${answers.length} 問正解（${Math.round(score/answers.length*100)}%）`));for(const a of answers){const p=E('p',`${a.ok?'✓':'×'} ${a.prompt} → ${a.correct}${a.ok?'':'（回答：'+a.selected+'）'}`);p.dir='auto';panel.append(p)}panel.append(button('同じ条件でもう一度',()=>{config();panel.querySelector('button')?.click()}),button('出題条件を変更',config),button('苦手単語一覧',reviewList));if(saveFailed)panel.append(E('p','復習記録を端末に保存できない場合があります。'));}
+ config();
+ const shortcut=button('単語テスト',()=>{show('test');panel.scrollIntoView({block:'start'})});$('vocabView').querySelector('.study-top')?.append(shortcut);
+}
+setupQuiz118();
+
+// GENGO v1.120: local learning statistics and portable backup.
+const G125_CHAR_TOTALS={"german": 36, "english": 43, "english-uk": 34, "english-au": 45, "french": 32, "italian": 32, "spanish": 32, "spanish-la": 40, "portuguese": 47, "danish": 22, "swedish": 25, "finnish": 26, "hungarian": 28, "polish": 33, "russian": 36, "greek": 32, "romanian": 26, "swahili": 31, "afrikaans": 35, "zulu": 40, "xhosa": 41, "amharic": 36, "yoruba": 30, "hausa": 35, "somali": 38, "quechua": 31, "guarani": 33, "aymara": 32, "cantonese": 39, "chinese": 39, "taiwan-mandarin": 42, "thai": 41, "lao": 43, "khmer": 45, "burmese": 48, "indonesian": 34, "malay": 39, "vietnamese": 48, "tagalog": 47, "kannada": 49, "hindi": 55, "mongolian": 35, "korean": 46, "turkish": 43, "arabic": 77};
+// GENGO v1.129: account-safe backup and private history paths; visible language-page time.
+const TIME128='gengo:study:time:v1:';
+const timeSession128=crypto.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
+let timeStart128=null;
+function timeActive128(){return hasLanguage&&document.visibilityState==='visible'&&auth126.currentUser?.uid===uid126;}
+function timeSave128(){
+ const now=Date.now();if(timeStart128===null)return;
+ let start=timeStart128;timeStart128=now;
+ if(now<=start)return;
+ try{while(start<now){const day=Math.floor(start/86400000),end=Math.min(now,(day+1)*86400000),key=TIME128+lang+':'+day+':'+timeSession128;
+ const a=JSON.parse(scoped126.getItem(key)||'[]');const last=a[a.length-1];if(last&&last[1]>=start)last[1]=Math.max(last[1],end);else a.push([start,end]);scoped126.setItem(key,JSON.stringify(a));start=end;}}catch(e){console.warn('Study time save failed',e);}
+}
+function timeUpdate128(){if(timeStart128!==null)timeSave128();timeStart128=timeActive128()?Date.now():null;}
+function timeTotal128(data,id){const intervals=[];for(const [k,a] of Object.entries(data)){if(!k.startsWith(TIME128)||id&&!k.startsWith(TIME128+id+':')||!Array.isArray(a))continue;for(const x of a){if(Array.isArray(x)&&Number.isFinite(x[0])&&Number.isFinite(x[1])&&x[0]>=0&&x[1]>x[0]&&x[1]<=Date.now()+60000)intervals.push(x.slice());}}intervals.sort((a,b)=>a[0]-b[0]);let total=0,end=-Infinity;for(const [a,b] of intervals){total+=Math.max(0,b-Math.max(a,end));end=Math.max(end,b);}return total;}
+function timeLabel128(ms){return ms===0?'0時間':ms<3600000?'1時間未満':Math.floor(ms/3600000)+'時間';}
+if(hasLanguage){document.addEventListener('visibilitychange',timeUpdate128);window.addEventListener('pagehide',()=>{timeSave128();timeStart128=null;sync127?.flush()});window.addEventListener('pageshow',timeUpdate128);A126.onAuthStateChanged(auth126,u=>{if(u?.uid!==uid126){timeSave128();timeStart128=null;}});out126.addEventListener('click',()=>{timeSave128();timeStart128=null;},true);setInterval(()=>{if(timeActive128()){if(timeStart128===null)timeStart128=Date.now();else timeSave128()}else if(timeStart128!==null){timeSave128();timeStart128=null;}},30000);timeUpdate128();}
+
+function setupStats120(){
+ if(isComparePage)return;
+ const E=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e};
+ const root=$(hasLanguage?'menuView':isJapanPage?'japanView':'homeView');if(!root)return;
+ const panel=E('section');panel.className='g116-panel g124-stats';const anchor=root.querySelector(hasLanguage?'.learning-menu':'.home-masthead');if(!anchor)return;anchor.before(panel);
+ const allowed=k=>/^(gengo:study:(progress|review):v1:|gengo:vocab:mastery:v1:)/.test(k)||k.startsWith('gengo:study:example-favorites:v1:')||k==='gengo:study:navigation:v1'||k==='gengo:study:days:v1'||k.startsWith(TIME128);
+ const read=k=>{try{return JSON.parse(scoped126.getItem(k)||'null')}catch{return null}};
+ const dayKey='gengo:study:days:v1';
+ function mark(){try{const d=new Date(),day=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');const days=read(dayKey)||{};days[day]=true;scoped126.setItem(dayKey,JSON.stringify(days))}catch{}}
+ if(hasLanguage){const prev=show;show=function(v){prev(v);};}
+ const status=E('p');status.setAttribute('role','status');
+ function button(t,fn){const b=E('button',t);b.type='button';b.className='g118-button';b.onclick=fn;return b}
+ function snapshot(){if(timeActive128())timeSave128();const data={};for(let i=0;i<scoped126.length;i++){const k=scoped126.key(i);if(allowed(k))data[k]=JSON.parse(scoped126.getItem(k))}return data}
+ function draw(){panel.replaceChildren(E('h2',hasLanguage?'学習記録｜'+LANGUAGES[lang][1]:'学習記録｜全言語'));try{const data=snapshot();let right=0,wrong=0,weak=0;
+ for(const [k,v] of Object.entries(data)){if(k.startsWith('gengo:study:review:v1:')&&(!hasLanguage||k==='gengo:study:review:v1:'+lang)){for(const r of Object.values(v||{})){right+=Number(r.right)||0;wrong+=Number(r.wrong)||0;if(r.wrong>0&&r.streak<2)weak++}}}
+ const totals={characters:{done:0,total:0},vocab:{done:0,total:0},grammar:{done:0,total:0}};
+ const ids=hasLanguage?[lang]:Object.keys(LANGUAGES).filter(id=>!id.startsWith('jp-'));
+ for(const id of ids){const base=id.startsWith('english')?'english':id.startsWith('spanish')?'spanish':id;const summary=data['gengo:study:progress:v1:summary:'+id]||{};const mastered=new Set(data['gengo:vocab:mastery:v1:'+base]||[]);const words=[...(id.startsWith('jp-')?[]:VOCAB_DATA.filter(v=>v.words[base])),...LOCAL_VOCAB_DATA.filter(v=>v.localLang===id&&v.words[id])];const g=GRAMMAR_LESSONS.filter(l=>l.lang===id);const state=data['gengo:study:progress:v1:'+id]||{};
+ const st={characters:{total:summary.characters?.total??G125_CHAR_TOTALS[id]??0,done:summary.characters?.done??0},vocab:{total:words.length,done:summary.vocab?.done??words.filter(v=>mastered.has(v.id)&&!needsReview(v.words[v.localLang?id:base])&&!(v.words[v.localLang?id:base]?.forms||[]).some(needsReview)).length},grammar:{total:g.length,done:g.filter(l=>(state.grammar||[]).includes(JSON.stringify([l.category,l.title,l.level||'']))).length}};
+ for(const k of Object.keys(totals)){totals[k].total+=st[k].total;totals[k].done+=Math.min(st[k].done,st[k].total)}}
+ for(const [key,label] of [['characters','文字・発音'],['vocab','単語帳'],['grammar','体系文法']]){const t=totals[key],row=E('div'),head=E('div');row.className='g125-row';head.className='g116-head';head.append(E('span',label),E('span',t.total?`${t.done} / ${t.total} · ${(100*t.done/t.total).toFixed(1)}%`:'教材準備中'));row.append(head);if(t.total){const bar=E('progress');bar.max=t.total;bar.value=t.done;bar.setAttribute('aria-label',label);row.append(bar)}panel.append(row)}
+ const grid=E('div');grid.className='g124-metrics';for(const [label,value] of [['累計学習時間',timeLabel128(timeTotal128(data,hasLanguage?lang:null))],['テスト回答',right+wrong+'問'],['正答率',right+wrong?Math.round(right/(right+wrong)*100)+'%':'—'],['苦手単語',weak+'語']]){const cell=E('div');cell.append(E('small',label),E('strong',value));grid.append(cell)}panel.append(grid);if(!hasLanguage)panel.append(E('small','外国語45言語の教材を集計。地域別の英語・スペイン語は共通語彙の進捗を各言語に反映します。'));}catch{panel.append(E('p','保存データを読み込めません。'))}
+ panel.append(E('p','バックアップは全言語の学習記録を対象とします。教材・音声キャッシュ・認証情報は含みません。復元は対象キーを上書きします。'));
+ panel.append(button('学習記録を更新',draw),button('バックアップを保存',()=>{try{const blob=new Blob([JSON.stringify({format:'gengo-learning-v1',created:new Date().toISOString(),ownerUid:uid126,data:snapshot()},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=E('a');a.href=url;a.download='gengo-learning-backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='バックアップを作成しました。'}catch{status.textContent='保存できませんでした。'}}));
+ const input=E('input');input.type='file';input.accept='.json,application/json';input.hidden=true;input.onchange=async()=>{try{const f=input.files[0];if(!f)return;if(f.size>10000000)throw Error();const b=JSON.parse(await f.text());if(b.format!=='gengo-learning-v1'||!b.data||typeof b.data!=='object'||Array.isArray(b.data))throw Error();if(b.ownerUid&&b.ownerUid!==uid126)throw Error('別アカウントのバックアップ');if(!b.ownerUid&&uid126!==OWNER)throw Error('旧形式のバックアップは元の所有者のみ復元可能');const entries=Object.entries(b.data);for(const [k,v] of entries){if(!allowed(k)||v===null||typeof v!=='object'||(k.startsWith('gengo:vocab:mastery:')&&(!Array.isArray(v)||v.some(x=>typeof x!=='string'))))throw Error()}if(!confirm('バックアップ内の学習記録で対応する端末内記録を上書きしますか？'))return;const old=entries.map(([k])=>[k,scoped126.getItem(k)]);try{for(const [k,v] of entries)scoped126.setItem(k,JSON.stringify(v))}catch(e){for(const [k,v] of old){try{v===null?scoped126.removeItem(k):scoped126.setItem(k,v)}catch{}}throw e}location.reload()}catch{status.textContent='復元できませんでした。バックアップ形式や保存容量を確認してください。'}finally{input.value=''}};panel.append(button('バックアップから復元',()=>input.click()),input,status);
+ }draw();
+}
+setupStats120();
+
+
+// GENGO v1.123 — example discovery, stable favorites and scene metadata.
+const G123_SCENES={home:'家庭・日常生活',friends:'友人・人間関係',love:'恋愛・感情',travel:'旅行・観光',food:'飲食店・料理',shopping:'買い物',work:'仕事・職場',school:'学校・学習',transport:'交通・移動',health:'健康・病院',hobby:'趣味・音楽',digital:'SNS・メッセージ',culture:'文化・習慣',nature:'天気・自然',discussion:'意見・議論',society:'社会・国際交流',other:'その他・未分類'};
+const G123_RULES={home:/家族|母親|父親|兄弟|姉妹|子供|子ども|寝室|掃除|洗濯|朝起き|自宅|家で|家に|毎朝|毎晩|歯磨|風呂/,friends:/友達|友人|仲間|同僚|知り合|待ち合わせ/,love:/恋人|彼氏|彼女が好き|愛して|恋し|結婚|悲し|嬉し|寂し|幸せ|心配|怒っ/,travel:/旅行|観光|ホテル|宿泊|空港|パスポート|海外|旅先|予約/,food:/料理|食べ|飲み|レストラン|食事|朝食|昼食|夕食|ご飯|コーヒー|お茶|野菜|果物|おいし|メニュー/,shopping:/買い|値段|価格|店で|お金|支払|会計|割引|商品|市場/,work:/仕事|職場|会社|会議|上司|社員|働|給料|書類|取引/,school:/学校|勉強|授業|先生|学生|宿題|試験|教室|学習|大学|教科書/,transport:/電車|バス|駅|自転車|車で|地下鉄|タクシー|運転|道路|乗り換|飛行機/,health:/病院|医者|薬|病気|痛い|健康|風邪|熱が|診察|怪我/,hobby:/音楽|楽器|映画|趣味|スポーツ|ゲーム|歌う|演奏|読書|絵を|写真|散歩/,digital:/メール|メッセージ|スマホ|電話|ネット|SNS|パソコン|投稿|アプリ/,culture:/祭り|文化|伝統|習慣|宗教|祝日|正月|クリスマス|歴史/,nature:/天気|雨|雪|風が|晴れ|山|海|川|森|花|動物|暑い|寒い|空が/,discussion:/意見|賛成|反対|議論|理由|考え|と思|必要|問題|説明/,society:/社会|国際|政府|政治|経済|環境|法律|外国人|世界|選挙/};
+function setupExamples123(){
+ if(!hasLanguage)return;
+ const key='gengo:study:example-favorites:v1:'+lang;let fav=new Set();try{const a=JSON.parse(scoped126.getItem(key)||'[]');if(Array.isArray(a))fav=new Set(a.filter(x=>typeof x==='string'))}catch{}
+ const E=(t,txt)=>{const e=document.createElement(t);if(txt!==undefined)e.textContent=txt;return e};
+ const controls=$('examplesSearch').parentElement,filters=E('div');filters.className='g123-filters';controls.append(filters);
+ const select=(label,opts)=>{const l=E('label',label),a=E('select');for(const [v,t] of opts){const o=E('option',t);o.value=v;a.append(o)}l.append(a);filters.append(l);a.onchange=()=>{examplesLimit=40;renderExamples()};return a};
+ const scene=select('場面',[['','すべて'],...Object.entries(G123_SCENES)]),level=select('語彙レベル',[['','すべて'],...(isDomestic?['基本','発展']:['A1','A2','B1','B2','C1','C2']).map(x=>[x,x]),['unknown','未設定']]),only=select('お気に入り',[['','すべて'],['yes','お気に入りのみ']]);
+ const button=(t,fn)=>{const b=E('button',t);b.type='button';b.className='g118-button';b.onclick=fn;return b};
+ const random=button('ランダム例文',()=>{const a=matching();if(a.length)draw([a[Math.floor(Math.random()*a.length)]],a.length,true)});filters.append(random,button('条件をリセット',()=>{scene.value=level.value=only.value=$('examplesSearch').value='';examplesLimit=40;renderExamples()}));
+ const status=E('p');status.setAttribute('role','status');controls.append(status);
+ const id=r=>r.v?'v:'+r.v.id:'x:'+String(r.x.id||r.word+'|'+r.e.standard);
+ const tags=r=>{const explicit=r.e.scenes||r.x?.scenes;if(Array.isArray(explicit)&&explicit.length)return explicit.filter(x=>G123_SCENES[x]);const a=Object.entries(G123_RULES).filter(([k,re])=>re.test(r.e.standard||'')).map(([k])=>k);return a.length?a:['other']};
+ const lv=r=>r.e.level||r.v?.level||r.x?.level||'unknown';
+ function matching(){const q=normalizeSearch($('examplesSearch').value).split(/\s+/u).filter(Boolean);return collectExamples().filter(r=>(!scene.value||tags(r).includes(scene.value))&&(!level.value||lv(r)===level.value)&&(!only.value||fav.has(id(r)))&&q.every(t=>normalizeSearch([r.word,r.v?.jp,r.x?.jp,r.e.before+r.e.focus+r.e.after,r.e.standard,r.e.note].filter(Boolean).join(' ')).includes(t)))}
+ function draw(rows,total,one=false){const list=$('examplesList');list.replaceChildren();$('examplesSearch').hidden=false;$('examplesCount').textContent=one?'ランダム表示：1 / '+total+' 件':total+' 件';$('examplesMore').hidden=one||total<=examplesLimit;random.disabled=!total;if(!rows.length){lessonEmpty(list,'該当する例文がありません','条件を変更してください。未登録の言語は例文追加後に表示されます。');return}for(const r of rows){const card=lessonElement('article','lesson-card'),title=E('h3',r.word);title.dir='auto';card.append(title,E('p',r.v?.jp||r.x?.jp||''));const meta=E('p',`${lv(r)==='unknown'?'レベル未設定':lv(r)} ／ ${tags(r).map(x=>G123_SCENES[x]).join('・')}`);meta.className='lesson-translation';card.append(meta);if(r.v)card.append(createDialectExample(r.v));else{const p=E('p',r.x.example);p.dir='auto';card.append(p,E('p',r.x.translation));if(!isDomestic)card.append(makeVocabPronButton(r.x.example,1,'sentence'),makeVocabPronButton(r.x.example,.75,'sentence'))}const star=button(fav.has(id(r))?'★ お気に入り登録済み':'☆ お気に入りに追加',()=>{const k=id(r);fav.has(k)?fav.delete(k):fav.add(k);try{scoped126.setItem(key,JSON.stringify([...fav]));status.textContent='お気に入りを保存しました。'}catch{status.textContent='端末への保存に失敗しました。'}star.textContent=fav.has(k)?'★ お気に入り登録済み':'☆ お気に入りに追加';star.setAttribute('aria-pressed',String(fav.has(k)));if(only.value)renderExamples()});star.setAttribute('aria-pressed',String(fav.has(id(r))));card.append(star);if(r.v)card.append(button('単語帳で確認',()=>{for(const k of REVIEW_FILTER_IDS)$(k).value='';$('vocabSearch').value=r.v.jp;vocabReturn='examples';show('vocab');setMode(true)}));list.append(card)}}
+ renderExamples=function(){const a=matching();draw(a.slice(0,examplesLimit),a.length)};
+ const oldShow=show;show=function(v){if(view==='examples'&&v!=='examples')stopPronunciation();oldShow(v);if(v==='examples')renderExamples()};
+ const oldReview=openReviewDetail;openReviewDetail=function(k){if(k==='favorites'){only.value='yes';scene.value=level.value=$('examplesSearch').value='';examplesLimit=40;show('examples')}else oldReview(k)};
+}
+setupExamples123();
+
+
+function compact124(){
+ const E=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt)e.textContent=txt;return e};
+ for(const root of document.querySelectorAll('main')){
+ const header=root.querySelector(':scope > header');if(!header)continue;
+ const tools=E('div','g124-tools');header.append(tools);
+ const theme=root.querySelector('.g121-appearance');if(theme){const select=theme.querySelector('select');const d=E('details','g124-theme'),summary=E('summary','','☀');summary.setAttribute('aria-label','画面テーマ');d.append(summary,select);tools.append(d);theme.remove();select.addEventListener('change',()=>{d.open=false})}
+ const stats=root.querySelector('.g124-stats');if(stats){const dialog=E('dialog','g124-dialog'),close=E('button','g124-icon','×');close.type='button';close.setAttribute('aria-label','閉じる');close.onclick=()=>dialog.close();dialog.append(close,stats);root.append(dialog);const b=E('button','g124-icon','▥');b.type='button';b.setAttribute('aria-label','学習記録・バックアップ');b.onclick=()=>{stats.querySelector('button')?.click();dialog.showModal()};tools.prepend(b)}
+ }
+ const menu=document.getElementById('menuView');if(menu){const panel=menu.querySelector('.g116-panel:not(.g117-panel):not(.g124-stats)');if(panel){const d=E('details','g124-progress'),sum=E('summary'),label=E('span','','学習進捗'),bar=E('progress');bar.max=100;bar.setAttribute('aria-label','全教材の学習進捗');const percent=E('span');sum.append(label,bar,percent);panel.before(d);d.append(sum,panel);const update=()=>{let total=0,done=0;for(const p of panel.querySelectorAll('progress')){total+=p.max;done+=p.value}const n=total?Math.round(done/total*100):0;bar.value=n;percent.textContent=n+'%'};new MutationObserver(update).observe(panel,{childList:true,subtree:true});update()}}
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',compact124);else compact124();
+
 if(hasLanguage) init();
+gate126.hidden=true;document.body.classList.remove("g126-locked");
 </script>
+<!-- GENGO v1.128: visible language study time -->
 </body>
 </html>
