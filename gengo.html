@@ -3121,8 +3121,48 @@ html[data-appearance="light"] .primary,html[data-appearance="light"] .study-mode
 <style>.g123-filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:12px 0}.g123-filters label{display:grid;gap:4px;flex:1 1 135px}.g123-filters select{width:100%;min-width:0}.g123-filters button{flex:1 1 135px}</style>
 <style>
 .g124-tools{display:flex;align-items:center;gap:6px;margin-left:auto;position:relative}.g124-icon,.g124-theme summary{cursor:pointer;min-width:40px;min-height:40px;display:grid;place-items:center;font-size:20px;padding:4px 8px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit}.g124-theme{position:relative}.g124-theme summary{list-style:none}.g124-theme summary::-webkit-details-marker{display:none}.g124-theme select{position:absolute;right:0;top:100%;z-index:20;min-width:170px}.g124-dialog{max-width:min(92vw,600px);max-height:85vh;overflow:auto;border:1px solid #71899a;border-radius:14px;background:var(--panel,#142534);color:inherit;padding:12px}.g124-dialog::backdrop{background:#0009}.g124-dialog>.g124-icon{margin-left:auto}.g124-dialog .g124-stats{margin:0;border:0;padding:8px}.g124-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.g124-metrics div{display:grid;gap:4px}.g124-metrics strong{font-size:1.25rem}.g124-progress{margin:8px 0}.g124-progress summary{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:12px}.g124-progress summary progress{flex:1;min-width:30px;height:6px}.g124-progress .g116-panel{margin:6px 0;padding:10px}.g124-progress .g116-panel h2{display:none}#menuView>.g117-panel{display:flex;align-items:center;gap:8px;border:0;padding:0;margin:4px 0}#menuView>.g117-panel .g117-row{margin:0;padding:0}#menuView>.g117-panel .g117-resume{font-size:12px}#homeView>.g117-panel:empty,#japanView>.g117-panel:empty{display:none}#homeView>.g117-panel,#japanView>.g117-panel{padding:8px;margin:6px 0}#homeView .g117-list,#japanView .g117-list{display:flex;overflow-x:auto;gap:8px}#homeView .g117-row,#japanView .g117-row{flex:0 0 auto;max-width:200px}#homeView .g117-panel h2,#japanView .g117-panel h2{font-size:12px;margin:4px 0}
-</style><style> .g116-panel progress,.g124-progress progress,.g125-row progress{appearance:none;-webkit-appearance:none;width:100%;height:8px;border:0;border-radius:20px;background:#81939e40;overflow:hidden;accent-color:#28b76e}.g124-progress summary progress{width:auto;flex:1}.g116-panel progress::-webkit-progress-bar,.g124-progress progress::-webkit-progress-bar{background:#81939e40;border-radius:20px}.g116-panel progress::-webkit-progress-value,.g124-progress progress::-webkit-progress-value{background:#28b76e;border-radius:20px}.g116-panel progress::-moz-progress-bar,.g124-progress progress::-moz-progress-bar{background:#28b76e;border-radius:20px}.g125-row{margin:10px 0}.g125-row .g116-head{display:flex;justify-content:space-between;gap:8px;font-size:13px}.g124-stats .g124-metrics{margin:16px 0}.g124-stats>small{font-size:11px;opacity:.8}</style></head>
-<body class="g126-locked"><style>body.g126-locked > :not(#g126Gate):not(script):not(style){display:none!important}#g126Gate{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#08131f;color:#eef5ff;padding:20px;overflow:auto}#g126Gate[hidden]{display:none!important}.g126-card{width:min(100%,390px);padding:24px;border:1px solid #40566b;border-radius:18px;background:#142638;display:grid;gap:12px}.g126-card input,.g126-card button{padding:12px;border-radius:8px;font:inherit}.g126-card input{width:100%;background:#fff;color:#142638}.g126-card button{cursor:pointer}.g126-account{position:fixed;bottom:12px;right:12px;z-index:90;background:#142638;color:white;border:1px solid #65798b;border-radius:12px;padding:9px 12px}.g126-account button{margin:4px;padding:8px}.g126-account summary{cursor:pointer}</style><section id="g126Gate"><form class="g126-card" id="g126Form"><h1>GENGO</h1><p>自分の学習記録にログイン</p><label>メールアドレス<input id="g126Email" type="email" autocomplete="username" required></label><label>パスワード<input id="g126Pass" type="password" autocomplete="current-password" required></label><button id="g126Submit" disabled>ログイン</button><button type="button" id="g126Reset" disabled>パスワードを忘れた場合</button><p id="g126Status" role="status">接続確認中…</p></form></section>
+</style><style> .g116-panel progress,.g124-progress progress,.g125-row progress{appearance:none;-webkit-appearance:none;width:100%;height:8px;border:0;border-radius:20px;background:#81939e40;overflow:hidden;accent-color:#28b76e}.g124-progress summary progress{width:auto;flex:1}.g116-panel progress::-webkit-progress-bar,.g124-progress progress::-webkit-progress-bar{background:#81939e40;border-radius:20px}.g116-panel progress::-webkit-progress-value,.g124-progress progress::-webkit-progress-value{background:#28b76e;border-radius:20px}.g116-panel progress::-moz-progress-bar,.g124-progress progress::-moz-progress-bar{background:#28b76e;border-radius:20px}.g125-row{margin:10px 0}.g125-row .g116-head{display:flex;justify-content:space-between;gap:8px;font-size:13px}.g124-stats .g124-metrics{margin:16px 0}.g124-stats>small{font-size:11px;opacity:.8}</style><style id="g130-css">
+/* v1.130 – compact controls, shared dark/light palettes */
+#g126Gate{background:radial-gradient(ellipse at 50% 18%,#153a4a 0,transparent 60%),linear-gradient(155deg,#091723,#07111c);color:#e9f6ff;padding:24px}
+#g126Gate::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#74d9f00b 1px,transparent 1px),linear-gradient(90deg,#74d9f00b 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(#000,transparent)}
+#g126Gate[data-phase="login"] #g130Loading,#g126Gate:not([data-phase="login"]) #g126Form{display:none!important}
+#g130Loading{display:grid;justify-items:center;gap:16px;color:#9ec5d4;font-size:13px;text-align:center;position:relative}
+.g130-emblem{display:grid;place-items:center;width:54px;height:54px;border:1px solid #5fd6e9;border-radius:50%;font-size:27px;color:#8ce7f1;background:#163340;box-shadow:0 0 22px #58d3ec38,inset 0 0 12px #52bfd72b}
+.g130-wordmark{font-family:Georgia,serif;letter-spacing:.25em;font-weight:600;font-size:24px;color:#8de7f1}
+.g130-loadingline{height:2px;width:120px;background:linear-gradient(90deg,transparent,#79ddeb,transparent);animation:g130pulse 1.6s ease-in-out infinite}
+@keyframes g130pulse{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.g130-loadingline{animation:none}}
+.g126-card{position:relative;max-width:410px;padding:28px 24px;gap:13px;border:1px solid #47778b;border-radius:20px;background:linear-gradient(140deg,#142b39f5,#0c1c2af5);box-shadow:0 22px 70px #0006,0 0 32px #54c9ed16}
+.g130-loginbrand{display:flex;align-items:center;justify-content:center;gap:15px;margin:4px 0 18px}
+.g126-card h1{font-size:23px;margin:0}.g126-card p{margin:0;color:#a7bdcc;font-size:14px;line-height:1.6}.g126-card label{font-size:13px;color:#c7deea;display:grid;gap:6px}
+.g126-card input{background:#0a1925;color:#e9f6ff;border:1px solid #497181;min-height:48px;font-size:16px;outline:none}.g126-card input:focus{border-color:#72e1ee;box-shadow:0 0 0 3px #72e1ee22}
+#g126Submit{background:linear-gradient(110deg,#65dce9,#8ef2d9);color:#09232c;border:0;font-weight:700;min-height:48px;margin-top:8px}
+#g126Reset{background:transparent;border:0;color:#9bdce9;font-size:13px;min-height:42px}#g126Status:empty{display:none}#g126Status{color:#ffd4af}
+.g126-account{position:relative;inset:auto;z-index:40;color:inherit;background:transparent;border:0;border-radius:0;padding:0;margin:0;flex:none}
+.g126-account>summary{list-style:none;display:grid;place-items:center;min-width:40px;min-height:40px;border:1px solid currentColor;border-radius:8px}.g126-account>summary::-webkit-details-marker{display:none}
+.g130-accountmenu{position:absolute;right:0;top:calc(100% + 8px);width:180px;display:grid;gap:5px;padding:12px;border:1px solid var(--edge);border-radius:12px;background:var(--panel);color:var(--ink);box-shadow:0 10px 25px #0005}
+.g126-account:not([open]) .g130-accountmenu{display:none}.g130-accountmenu strong{padding:2px 5px 8px;border-bottom:1px solid var(--edge)}.g130-accountmenu button{margin:0;background:transparent;color:inherit;border:1px solid var(--edge);border-radius:8px;min-height:40px}
+.g124-tools{gap:5px;flex-shrink:0}.g124-tools .g124-icon,.g124-tools .g124-theme summary,.g126-account>summary{min-width:38px;min-height:40px;padding:4px}
+#languageView>.top{gap:6px}#languageView>.top .quiet{min-width:0;padding:7px 9px;white-space:nowrap}#languageView>.top .brand{white-space:nowrap;min-width:0}
+@media(max-width:430px){#languageView>.top .brand{font-size:15px;letter-spacing:.03em}#languageView>.top .mark{width:26px;height:26px;font-size:14px}#languageView>.top .quiet{font-size:12px}#languageView>.top .g124-tools{gap:4px;margin-left:0}#languageView>.top .g124-icon,#languageView>.top .g124-theme summary,#languageView>.top .g126-account>summary{min-width:34px;min-height:38px}}
+#homeView>.g117-panel,#japanView>.g117-panel{padding:0;border:0;margin:4px 0 10px}
+.g130-history{margin:5px 0;border:1px solid var(--edge,#54788a);border-radius:12px;background:var(--panel);overflow:hidden}
+.g130-history-summary{display:flex;align-items:center;gap:9px;min-height:46px;padding:8px 12px;cursor:pointer;list-style:none;font-size:13px}.g130-history-summary::-webkit-details-marker{display:none}
+.g130-history-title{font-weight:700;flex:none}.g130-history-sub{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);margin-left:auto}.g130-chevron{font-size:20px;line-height:1;flex:none}.g130-history[open] .g130-chevron{transform:rotate(180deg)}
+#homeView .g130-history .g117-list,#japanView .g130-history .g117-list{display:block;max-height:min(38vh,300px);overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 10px}
+#homeView .g130-history .g117-row,#japanView .g130-history .g117-row{max-width:none;min-width:0;padding:6px 0;gap:8px;border-top:1px solid var(--edge,#54788a)}
+.g130-history-link{min-width:0;flex:1;display:grid;gap:3px;text-decoration:none;color:inherit;padding:4px 0}.g130-history-link strong,.g130-history-link small{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.g130-history-link small{color:var(--muted);font-size:12px}
+.g130-history .g117-star{min-width:38px;min-height:38px;font-size:20px}
+.g130-panel{display:none!important}.g130-panel.g130-open:not([hidden]){display:block!important;position:fixed!important;z-index:60;top:var(--g130-top,72px)!important;left:50%;transform:translateX(-50%);width:min(calc(100vw - 24px),680px);max-height:calc(100dvh - var(--g130-top,72px) - 16px);overflow:auto;overscroll-behavior:contain;padding:14px!important;margin:0!important;border:1px solid var(--edge)!important;border-radius:14px;background:var(--panel)!important;box-shadow:0 14px 40px #0008}
+.g130-panel.g130-open.study-categories:not([hidden]){display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:7px}
+.g130-panel.study-categories button{white-space:normal;min-height:42px;text-align:left;overflow-wrap:anywhere}
+.g130-current{display:grid;grid-template-columns:38px minmax(0,1fr) 38px;gap:8px;align-items:center;margin:6px 0 10px;padding:6px 0}
+.g130-current span{text-align:center;font-size:14px;font-weight:700;overflow-wrap:anywhere}.g130-current button{padding:4px;min-height:38px;font-size:17px;background:transparent;color:var(--a);border:1px solid var(--edge);border-radius:8px;cursor:pointer}.g130-current button:disabled{opacity:.3}
+#vocabControls{position:static;box-shadow:none;border:0;padding:0}#vocabControls .g130-panel .vocab-filters{margin:8px 0}.g130-panel .search{width:100%}
+.g130-filter-title{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 6px;font-weight:700}.g130-filter-title button{background:transparent;color:inherit;border:1px solid var(--edge);border-radius:8px;padding:6px 12px;min-height:38px}
+.g130-panel[hidden],.g130-current[hidden],.g130-more[hidden]{display:none!important}
+
+</style></head>
+<body class="g126-locked"><style>body.g126-locked > :not(#g126Gate):not(script):not(style){display:none!important}#g126Gate{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#08131f;color:#eef5ff;padding:20px;overflow:auto}#g126Gate[hidden]{display:none!important}.g126-card{width:min(100%,390px);padding:24px;border:1px solid #40566b;border-radius:18px;background:#142638;display:grid;gap:12px}.g126-card input,.g126-card button{padding:12px;border-radius:8px;font:inherit}.g126-card input{width:100%;background:#fff;color:#142638}.g126-card button{cursor:pointer}.g126-account{position:fixed;bottom:12px;right:12px;z-index:90;background:#142638;color:white;border:1px solid #65798b;border-radius:12px;padding:9px 12px}.g126-account button{margin:4px;padding:8px}.g126-account summary{cursor:pointer}</style><section id="g126Gate" data-phase="checking"><div id="g130Loading" role="status"><span class="g130-emblem">言</span><span class="g130-wordmark">GENGO</span><span class="g130-loadingline"></span><span id="g130LoadingText">接続を確認しています…</span></div><form class="g126-card" id="g126Form"><div class="g130-loginbrand"><span class="g130-emblem">言</span><span class="g130-wordmark">GENGO</span></div><h1>ログイン</h1><p>自分の学習記録にログイン</p><label>メールアドレス<input id="g126Email" type="email" autocomplete="username" required></label><label>パスワード<input id="g126Pass" type="password" autocomplete="current-password" required></label><button id="g126Submit" disabled>ログイン</button><button type="button" id="g126Reset" disabled>パスワードを忘れた場合</button><p id="g126Status" role="status">接続確認中…</p></form></section>
 <main id="homeView" class="home-shell">
     <header class="home-masthead">
       <div class="home-mark" aria-hidden="true">言</div>
@@ -3470,16 +3510,16 @@ let app126,auth126,A126;
 const user126=await new Promise(resolve=>{(async()=>{try{
  const M=await import(base126+'firebase-app.js'); A126=await import(base126+'firebase-auth.js'); app126=M.initializeApp(config);auth126=A126.getAuth(app126);await auth126.authStateReady();
  const email=document.getElementById('g126Email'),pass=document.getElementById('g126Pass'),submit=document.getElementById('g126Submit'),reset=document.getElementById('g126Reset');
- submit.disabled=reset.disabled=false;status126.textContent='';
+ submit.disabled=reset.disabled=false;status126.textContent='';if(auth126.currentUser&&MEMBERS126.has(auth126.currentUser.uid)){gate126.dataset.phase="loading";document.getElementById("g130LoadingText").textContent="学習データを読み込んでいます…";}else gate126.dataset.phase="login";
  document.getElementById('g126Form').onsubmit=async e=>{e.preventDefault();submit.disabled=true;try{const r=await A126.signInWithEmailAndPassword(auth126,email.value.trim(),pass.value);if(!MEMBERS126.has(r.user.uid)){await A126.signOut(auth126);status126.textContent='利用が許可されていないアカウントです。'}}catch{status126.textContent='ログインできません。メールアドレス・パスワードを確認してください。'}finally{pass.value='';submit.disabled=false}};
  reset.onclick=async()=>{if(!email.validity.valid||!email.value){status126.textContent='メールアドレスを入力してください。';return}try{await A126.sendPasswordResetEmail(auth126,email.value.trim());status126.textContent='再設定メールの送信を受け付けました。'}catch{status126.textContent='送信できませんでした。時間をおいて再試行してください。'}};
- A126.onAuthStateChanged(auth126,u=>{if(u&&MEMBERS126.has(u.uid)){resolve(u)}else if(u){A126.signOut(auth126).catch(()=>{});status126.textContent='利用が許可されていないアカウントです。'}});
- }catch{status126.textContent='Firebaseに接続できません。ネット接続を確認し、再読み込みしてください。'}})()});
+ A126.onAuthStateChanged(auth126,u=>{if(u&&MEMBERS126.has(u.uid)){gate126.dataset.phase="loading";document.getElementById("g130LoadingText").textContent="学習データを読み込んでいます…";resolve(u)}else if(u){gate126.dataset.phase="login";A126.signOut(auth126).catch(()=>{});status126.textContent='利用が許可されていないアカウントです。'}});
+ }catch{gate126.dataset.phase="login";status126.textContent='Firebaseに接続できません。ネット接続を確認し、再読み込みしてください。'}})()});
 const uid126=user126.uid, prefix126='gengo:account:v1:'+uid126+':', raw126=window.localStorage;
 // Preserve legacy records; copy only to the original owner's namespace, once per browser.
 try{if(uid126===OWNER&&!raw126.getItem(prefix126+'migration')){const keys=Array.from({length:raw126.length},(_,i)=>raw126.key(i));for(const k of keys){if(k&&/^(gengo:study:|gengo:vocab:mastery:)/.test(k)&&raw126.getItem(prefix126+k)===null)raw126.setItem(prefix126+k,raw126.getItem(k));}raw126.setItem(prefix126+'migration','1')}}catch{}
 const scoped126={getItem:k=>raw126.getItem(prefix126+k),setItem:(k,v)=>raw126.setItem(prefix126+k,v),removeItem:k=>raw126.removeItem(prefix126+k),get keys(){return Array.from({length:raw126.length},(_,i)=>raw126.key(i)).filter(k=>k&&k.startsWith(prefix126)&&k!==prefix126+'migration').map(k=>k.slice(prefix126.length))},get length(){return this.keys.length},key(i){return this.keys[i]??null}};
-const account126=document.createElement('details');account126.className='g126-account';const summary126=document.createElement('summary');summary126.textContent=uid126===OWNER?'こうすけ':'アル';account126.append(summary126);const out126=document.createElement('button'),pw126=document.createElement('button');out126.textContent='ログアウト';pw126.textContent='パスワード再設定';account126.append(out126,pw126);document.body.append(account126);
+const account126=document.createElement('details');account126.className='g126-account';const summary126=document.createElement('summary');summary126.setAttribute('aria-label','アカウント');summary126.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg>';account126.append(summary126);const out126=document.createElement('button'),pw126=document.createElement('button');out126.textContent='ログアウト';pw126.textContent='パスワード再設定';const accountMenu130=document.createElement('div');accountMenu130.className='g130-accountmenu';const accountName130=document.createElement('strong');accountName130.textContent=uid126===OWNER?'こうすけ':'アル';accountMenu130.append(accountName130,pw126,out126);account126.append(accountMenu130);
 out126.onclick=async()=>{try{await Promise.race([sync127?.flush(),new Promise(r=>setTimeout(r,2500))]);await A126.signOut(auth126);location.reload()}catch{alert('ログアウトできませんでした。')}};
 pw126.onclick=async()=>{if(!confirm('登録メールアドレスにパスワード再設定リンクを送りますか？'))return;try{await A126.sendPasswordResetEmail(auth126,user126.email);alert('再設定メールを送信しました。')}catch{alert('送信できませんでした。')}};
 A126.onAuthStateChanged(auth126,u=>{if(u?.uid!==uid126){document.body.classList.add('g126-locked');location.reload()}});
@@ -10733,7 +10773,7 @@ function setupProgress116(){
  function write(key,value){try{scoped126.setItem(key,JSON.stringify(value))}catch(e){failed=true}}
  const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
  function row(name,stat){const r=el('div','g116-row'),head=el('div','g116-head');head.append(el('span','',name),el('span','',stat.total?`${stat.done} / ${stat.total} · ${Math.round(stat.done/stat.total*100)}%`:'教材準備中'));r.append(head);if(stat.total){const p=el('progress');p.max=stat.total;p.value=stat.done;p.setAttribute('aria-label',name);r.append(p)}return r}
- if(!hasLanguage){for(const a of document.querySelectorAll('a[href*="lang="]')){const id=new URL(a.href,location.href).searchParams.get('lang');const stat=read(prefix+'summary:'+id,null);if(!stat||!a.closest('#homeView,#japanView'))continue;const small=el('small','g116-home',`文字・発音 ${stat.characters.done}/${stat.characters.total} · 語彙 ${stat.vocab.done}/${stat.vocab.total}`);a.append(small)}return}
+ if(!hasLanguage)return;
  const section=$('charactersView'),tabs=section.querySelector('.study-categories'),state=read(prefix+lang,{});const chars=new Set(Array.isArray(state.characters)?state.characters:[]),grammar=new Set(Array.isArray(state.grammar)?state.grammar:[]);
  const panel=el('section','g116-panel');panel.append(el('h2','','学習進捗'));$('menuView').querySelector('.learning-menu').before(panel);
  const charPanel=el('div','g116-panel');tabs.after(charPanel);const gramPanel=el('div','g116-panel');$('grammarCategories').after(gramPanel);
@@ -10764,7 +10804,7 @@ function setupNavigation117(){
  const desc=r=>r&&labels[r.view]?[labels[r.view],r.category].filter(Boolean).join(' ／ '):'学習メニュー';
  function star(id,refresh){const b=E('button','g117-star');b.type='button';const update=()=>{const yes=state.favorites.includes(id);b.textContent=yes?'★':'☆';b.setAttribute('aria-pressed',String(yes));b.setAttribute('aria-label',name(id)+(yes?'をお気に入りから外す':'をお気に入りに追加'))};update();b.onclick=()=>{state.favorites=state.favorites.includes(id)?state.favorites.filter(x=>x!==id):[...state.favorites,id];save();update();refresh?.()};return b}
  if(!hasLanguage){if(isComparePage)return;const root=$(isJapanPage?'japanView':'homeView'),panel=E('section','g116-panel g117-panel');root.querySelector('.home-masthead').after(panel);
- function draw(){panel.replaceChildren();for(const [title,ids] of [['お気に入りの言語',state.favorites],['最近学習した言語',state.recent.slice(0,8)]]){if(!ids.some(valid))continue;panel.append(E('h2','',title));const list=E('div','g117-list');const selected=[...new Set(ids)].filter(valid);if(!selected.length)list.append(E('p','status','まだ登録されていません。'));for(const id of selected){const r=E('div','g117-row');const c=E('div','g117-info');c.append(link(id));if(state.last[id]){const a=link(id,true);a.textContent='続きから：'+desc(state.last[id]);a.classList.add('g117-resume');c.append(a)}r.append(c,star(id,draw));list.append(r)}panel.append(list)}if(storageFailed)panel.append(E('p','status','端末への保存ができない場合があります。'))}
+ function draw(){const opened=new Set([...panel.querySelectorAll('details[open]')].map(d=>d.dataset.group));panel.replaceChildren();for(const [group,title,ids] of [['favorites','お気に入りの言語',state.favorites],['recent','最近の学習',state.recent]]){const selected=[...new Set(ids)].filter(valid);if(!selected.length)continue;const d=E('details','g130-history');d.dataset.group=group;d.open=opened.has(group);const sum=E('summary','g130-history-summary'),label=E('span','g130-history-title',title),sub=E('span','g130-history-sub',group==='recent'?'前回：'+name(selected[0]):selected.length+' 件');sum.append(label,sub,E('span','g130-chevron','⌄'));d.append(sum);const list=E('div','g117-list');for(const id of selected){const r=E('div','g117-row'),c=E('a','g130-history-link');c.href='?lang='+encodeURIComponent(id)+(state.last[id]?'&resume=1':'');c.append(E('strong','',name(id)),E('small','',desc(state.last[id])));r.append(c,star(id,draw));list.append(r)}d.append(list);panel.append(d)}if(storageFailed)panel.append(E('p','status','端末への保存ができない場合があります。'))}
  draw();return}
  const menu=$('menuView'),panel=E('section','g116-panel g117-panel');menu.querySelector('.learning-menu').before(panel);
  function draw(){panel.replaceChildren();const r=E('div','g117-row'),b=star(lang,draw);r.append(b);panel.append(r);const last=state.last[lang];if(last&&labels[last.view]){const a=link(lang,true);a.textContent='続きから学習：'+desc(last);a.classList.add('g117-resume');a.onclick=e=>{e.preventDefault();restore(last)};panel.append(a)}if(storageFailed)panel.append(E('p','status','端末への保存ができない場合があります。'))}
@@ -10895,8 +10935,49 @@ function compact124(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',compact124);else compact124();
 
 if(hasLanguage) init();
+// GENGO v1.130: shared compact learning controls.
+function compact130(){
+ const E=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x};
+ const activeRoot=$(hasLanguage?'languageView':isJapanPage?'japanView':isComparePage?'compareView':'homeView');
+ const header=activeRoot.querySelector(':scope > header');
+ const tools=header.querySelector('.g124-tools')||header.appendChild(E('div','g124-tools'));
+ tools.append(account126);
+ document.addEventListener('click',e=>{if(account126.open&&!account126.contains(e.target))account126.open=false;});
+ if(!hasLanguage)return;
+ const more=E('button','g124-icon g130-more','⋮');more.type='button';more.hidden=true;more.setAttribute('aria-expanded','false');tools.prepend(more);
+ let opened=null,lastY=window.scrollY;
+ const panels=new Map();
+ function close(){if(opened)opened.classList.remove('g130-open');opened=null;more.setAttribute('aria-expanded','false')}
+ function toggle(){const p=panels.get(view);if(!p||p.hidden)return;if(opened===p){close();return}close();account126.open=false;document.documentElement.style.setProperty('--g130-top',Math.max(8,header.getBoundingClientRect().bottom+5)+'px');p.classList.add('g130-open');opened=p;more.setAttribute('aria-expanded','true')}
+ more.onclick=toggle;
+ function register(v,p,label){p.classList.add('g130-panel');p.dataset.g130Label=label;p.id=p.id||'g130-'+v;panels.set(v,p);}
+ function filter(v,host,nodes){if(!nodes.length)return;const p=E('div','g130-filterpanel');nodes[0].before(p);const h=E('div','g130-filter-title','表示・検索条件'),b=E('button','','閉じる');b.type='button';b.onclick=close;h.append(b);p.append(h,...nodes);register(v,p,'表示・検索条件');}
+ const vc=$('vocabControls');if(vc)filter('vocab',vc,[...vc.children].filter(n=>!n.classList.contains('row')&&n.id!=='vocabCount'));
+ const ec=$('expressionSearch');if(ec)filter('expression',ec.parentElement,[ec]);
+ const ex=$('examplesSearch');if(ex){const host=ex.parentElement;filter('examples',host,[ex,...host.querySelectorAll('.g123-filters')]);}
+ for(const [v,id] of Object.entries(views)){
+  const root=$(id);if(!root||panels.has(v))continue;
+  const tabs=root.querySelector('.study-categories');if(!tabs||!tabs.querySelector('button[data-category]'))continue;
+  register(v,tabs,'学習項目');
+  const nav=E('div','g130-current'),prev=E('button','','‹'),name=E('span'),next=E('button','','›');prev.type=next.type='button';prev.setAttribute('aria-label','前の学習項目');next.setAttribute('aria-label','次の学習項目');nav.append(prev,name,next);tabs.before(nav);
+  const all=()=>[...tabs.querySelectorAll('button[data-category]')].filter(b=>!b.hidden);const index=()=>Math.max(0,all().findIndex(b=>b.getAttribute('aria-pressed')==='true'));
+  function refresh(){const a=all(),i=index();nav.hidden=tabs.hidden||!a.length;name.textContent=a[i]?.textContent.trim()||'';prev.disabled=i<=0;next.disabled=i>=a.length-1;}
+  function pick(delta){all()[index()+delta]?.click();refresh();window.scrollTo(0,0)}
+  prev.onclick=()=>pick(-1);next.onclick=()=>pick(1);
+  tabs.addEventListener('click',e=>{if(e.target.closest('button[data-category]')){close();refresh();if(v==='characters'||v==='grammar')window.scrollTo(0,0)}});
+  new MutationObserver(refresh).observe(tabs,{attributes:true,attributeFilter:['aria-pressed','hidden'],childList:true,subtree:true});refresh();
+ }
+ function update(){const p=panels.get(view);more.hidden=!p||p.hidden;more.setAttribute('aria-label',p?.dataset.g130Label||'メニュー');if(p)more.setAttribute('aria-controls',p.id);else more.removeAttribute('aria-controls');}
+ const oldShow=show;show=function(v){close();oldShow(v);update();};
+ document.addEventListener('click',e=>{if(opened&&!opened.contains(e.target)&&!more.contains(e.target))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(opened){close();more.focus()}account126.open=false}});
+ window.addEventListener('scroll',()=>{const y=window.scrollY;if(opened&&Math.abs(y-lastY)>10&&!opened.contains(document.activeElement))close();lastY=y},{passive:true});
+ update();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',compact130);else compact130();
+
 gate126.hidden=true;document.body.classList.remove("g126-locked");
 </script>
-<!-- GENGO v1.128: visible language study time -->
+<!-- GENGO v1.130: compact study UI; original learning data and account storage retained -->
 </body>
 </html>
